@@ -52,27 +52,27 @@ tr.latest td{background:rgba(56,189,248,0.08);border-color:#38bdf8;font-weight:5
     <a href="https://belionchen.github.io//" class="back-link">← 返回仪表盘</a>
     <h1>📊 多资产跨赛道ETF轮动策略 v2</h1>
     <div class="sub">4因子轮动 · 持有2只 · 掉出前7才卖 · 日频检查</div>
-    <div class="updated">🕐 部署于 2026-12-07 14:37 CST | 数据截止 2026-08-25</div>
+    <div class="updated">🕐 部署于 2026-12-08 15:15 CST | 数据截止 2026-12-08</div>
     <div class="metric-grid">
-      <div class="metric-card"><div class="label">年化收益</div><div class="value up">29.5%</div><div class="sub-value">超额 16.2%</div></div>
-      <div class="metric-card"><div class="label">Sharpe</div><div class="value">1.47</div><div class="sub-value">基准 13.3%</div></div>
-      <div class="metric-card"><div class="label">最大回撤</div><div class="value down">-15.9%</div><div class="sub-value">Calmar 1.86</div></div>
-      <div class="metric-card"><div class="label">年化波动</div><div class="value">18.8%</div><div class="sub-value">胜率 51.1%</div></div>
-      <div class="metric-card"><div class="label">组合实际波动率</div><div class="value">14.9%</div><div class="sub-value">✅ 正常</div></div>
-      <div class="metric-card"><div class="label">回测区间</div><div class="value" style="font-size:0.95rem;">2023-12-29 ~ 2026-08-25</div><div class="sub-value">2.5年 · 48只ETF · 调仓71次</div></div>
+      <div class="metric-card"><div class="label">年化收益</div><div class="value up">17.9%</div><div class="sub-value">超额 11.8%</div></div>
+      <div class="metric-card"><div class="label">Sharpe</div><div class="value">1.03</div><div class="sub-value">基准 6.2%</div></div>
+      <div class="metric-card"><div class="label">最大回撤</div><div class="value down">-19.1%</div><div class="sub-value">Calmar 0.94</div></div>
+      <div class="metric-card"><div class="label">年化波动</div><div class="value">17.6%</div><div class="sub-value">胜率 48.6%</div></div>
+      <div class="metric-card"><div class="label">组合实际波动率</div><div class="value">15.8%</div><div class="sub-value">⚠️ 超过目标15%</div></div>
+      <div class="metric-card"><div class="label">回测区间</div><div class="value" style="font-size:0.95rem;">2023-08-18 ~ 2026-12-08</div><div class="sub-value">3.2年 · 48只ETF · 调仓90次</div></div>
     </div>
     <div class="metric-grid" style="margin-top:12px;">
-      <div class="metric-card"><div class="label">市场状态</div><div class="value state-osc">🟡 震荡</div><div class="sub-value">分数: -11.4 · 动量+反转，降低仓位</div></div>
-      <div class="metric-card"><div class="label">创业板指</div><div class="value">2354</div><div class="sub-value">80日趋势线: 2150 · 偏离: <span class="up">+9.49%</span></div></div>
-      <div class="metric-card"><div class="label">创业板指趋势线20日变化</div><div class="value" class="down">-22.49%</div><div class="sub-value">创业板指80日低延迟趋势线过去20日变化率 向下</div></div>
-      <div class="metric-card"><div class="label">当前持仓</div><div class="value" style="font-size:0.9rem;">医疗, 家电</div><div class="sub-value">2只 / 2只</div></div>
+      <div class="metric-card"><div class="label">市场状态</div><div class="value state-osc">🟡 震荡</div><div class="sub-value">分数: -11.5 · 动量+反转，降低仓位</div></div>
+      <div class="metric-card"><div class="label">创业板指</div><div class="value">2301</div><div class="sub-value">80日趋势线: 2126 · 偏离: <span class="up">+8.24%</span></div></div>
+      <div class="metric-card"><div class="label">创业板指趋势线20日变化</div><div class="value" class="down">-22.62%</div><div class="sub-value">创业板指80日低延迟趋势线过去20日变化率 向下</div></div>
+      <div class="metric-card"><div class="label">当前持仓</div><div class="value" style="font-size:0.9rem;">银行, 东南亚科技</div><div class="sub-value">2只 / 2只</div></div>
     </div>
   </div>
 </div>
 <div class="container">
   <div class="tabs">
     <div class="tab active" data-tab="nav" onclick="switchTab('nav')">📈 净值曲线</div>
-    <div class="tab" data-tab="trades" onclick="switchTab('trades')">📋 交易明细 (71笔)</div>
+    <div class="tab" data-tab="trades" onclick="switchTab('trades')">📋 交易明细 (90笔)</div>
     <div class="tab" data-tab="scores" onclick="switchTab('scores')">🎯 ETF评分榜</div>
     <div class="tab" data-tab="config" onclick="switchTab('config')">⚙️ 策略配置</div>
   </div>
@@ -89,65 +89,177 @@ tr.latest td{background:rgba(56,189,248,0.08);border-color:#38bdf8;font-weight:5
         </tr></thead>
         <tbody>
 <tr class="latest">
-<td style="white-space:nowrap">2026-08-21</td><td><span class='badge'>医疗</span></td><td><span class='badge'>钢铁</span></td>
-<td style="font-size:12px"><span class='badge'>家电</span>, <span class='badge'>医疗</span></td>
-<td style="text-align:right">1.9295</td>
-<td style="text-align:right;color:#f87171">-1.49%</td>
+<td style="white-space:nowrap">2026-11-06</td><td><span class='badge'>东南亚科技</span></td><td><span class='badge'>印度</span></td>
+<td style="font-size:12px"><span class='badge'>银行</span>, <span class='badge'>东南亚科技</span></td>
+<td style="text-align:right">1.6980</td>
+<td style="text-align:right;color:#4ade80">+1.04%</td>
 <td style="text-align:right">50.0%</td>
-<td style="font-size:11px;color:#8892a8">钢铁掉出前7</td>
+<td style="font-size:11px;color:#8892a8">印度掉出前7</td>
 </tr>
 <tr>
-<td style="white-space:nowrap">2026-08-18</td><td><span class='badge'>家电</span></td><td><span class='badge'>沙特</span></td>
-<td style="font-size:12px"><span class='badge'>家电</span>, <span class='badge'>钢铁</span></td>
-<td style="text-align:right">1.9586</td>
-<td style="text-align:right;color:#4ade80">+1.04%</td>
+<td style="white-space:nowrap">2026-11-05</td><td><span class='badge'>银行</span></td><td><span class='badge'>恒生消费</span></td>
+<td style="font-size:12px"><span class='badge'>银行</span>, <span class='badge'>印度</span></td>
+<td style="text-align:right">1.6805</td>
+<td style="text-align:right;color:#4ade80">+8.15%</td>
+<td style="text-align:right">50.0%</td>
+<td style="font-size:11px;color:#8892a8">恒生消费掉出前7</td>
+</tr>
+<tr>
+<td style="white-space:nowrap">2026-10-29</td><td><span class='badge'>印度</span></td><td><span class='badge'>巴西</span></td>
+<td style="font-size:12px"><span class='badge'>恒生消费</span>, <span class='badge'>印度</span></td>
+<td style="text-align:right">1.5538</td>
+<td style="text-align:right;color:#f87171">-1.82%</td>
+<td style="text-align:right">50.0%</td>
+<td style="font-size:11px;color:#8892a8">巴西掉出前7</td>
+</tr>
+<tr>
+<td style="white-space:nowrap">2026-10-28</td><td><span class='badge'>巴西</span></td><td><span class='badge'>银行</span></td>
+<td style="font-size:12px"><span class='badge'>恒生消费</span>, <span class='badge'>巴西</span></td>
+<td style="text-align:right">1.5826</td>
+<td style="text-align:right;color:#f87171">-0.43%</td>
+<td style="text-align:right">50.0%</td>
+<td style="font-size:11px;color:#8892a8">银行掉出前7</td>
+</tr>
+<tr>
+<td style="white-space:nowrap">2026-10-26</td><td><span class='badge'>恒生消费</span></td><td><span class='badge'>纳指科技</span></td>
+<td style="font-size:12px"><span class='badge'>银行</span>, <span class='badge'>恒生消费</span></td>
+<td style="text-align:right">1.5894</td>
+<td style="text-align:right;color:#f87171">-5.36%</td>
+<td style="text-align:right">50.0%</td>
+<td style="font-size:11px;color:#8892a8">纳指科技掉出前7</td>
+</tr>
+<tr>
+<td style="white-space:nowrap">2026-10-14</td><td><span class='badge'>纳指科技</span></td><td><span class='badge'>标普500</span></td>
+<td style="font-size:12px"><span class='badge'>银行</span>, <span class='badge'>纳指科技</span></td>
+<td style="text-align:right">1.6794</td>
+<td style="text-align:right;color:#4ade80">+1.42%</td>
+<td style="text-align:right">50.0%</td>
+<td style="font-size:11px;color:#8892a8">标普500掉出前7</td>
+</tr>
+<tr>
+<td style="white-space:nowrap">2026-09-21</td><td><span class='badge'>银行</span></td><td><span class='badge'>农业</span></td>
+<td style="font-size:12px"><span class='badge'>银行</span>, <span class='badge'>标普500</span></td>
+<td style="text-align:right">1.6560</td>
+<td style="text-align:right;color:#4ade80">+1.59%</td>
+<td style="text-align:right">50.0%</td>
+<td style="font-size:11px;color:#8892a8">农业掉出前7</td>
+</tr>
+<tr>
+<td style="white-space:nowrap">2026-09-15</td><td><span class='badge'>农业</span></td><td><span class='badge'>德国</span></td>
+<td style="font-size:12px"><span class='badge'>农业</span>, <span class='badge'>标普500</span></td>
+<td style="text-align:right">1.6300</td>
+<td style="text-align:right;color:#f87171">-1.33%</td>
+<td style="text-align:right">50.0%</td>
+<td style="font-size:11px;color:#8892a8">德国掉出前7</td>
+</tr>
+<tr>
+<td style="white-space:nowrap">2026-09-08</td><td><span class='badge'>德国</span></td><td><span class='badge'>医疗</span></td>
+<td style="font-size:12px"><span class='badge'>标普500</span>, <span class='badge'>德国</span></td>
+<td style="text-align:right">1.6519</td>
+<td style="text-align:right;color:#f87171">-1.17%</td>
+<td style="text-align:right">50.0%</td>
+<td style="font-size:11px;color:#8892a8">医疗掉出前7</td>
+</tr>
+<tr>
+<td style="white-space:nowrap">2026-08-27</td><td><span class='badge'>标普500</span></td><td><span class='badge'>家电</span></td>
+<td style="font-size:12px"><span class='badge'>医疗</span>, <span class='badge'>标普500</span></td>
+<td style="text-align:right">1.6714</td>
+<td style="text-align:right;color:#4ade80">+2.32%</td>
+<td style="text-align:right">50.0%</td>
+<td style="font-size:11px;color:#8892a8">家电掉出前7</td>
+</tr>
+<tr>
+<td style="white-space:nowrap">2026-08-24</td><td><span class='badge'>医疗</span></td><td><span class='badge'>光伏</span></td>
+<td style="font-size:12px"><span class='badge'>家电</span>, <span class='badge'>医疗</span></td>
+<td style="text-align:right">1.6335</td>
+<td style="text-align:right;color:#f87171">-3.48%</td>
+<td style="text-align:right">50.0%</td>
+<td style="font-size:11px;color:#8892a8">光伏掉出前7</td>
+</tr>
+<tr>
+<td style="white-space:nowrap">2026-08-17</td><td><span class='badge'>光伏</span></td><td><span class='badge'>沙特</span></td>
+<td style="font-size:12px"><span class='badge'>家电</span>, <span class='badge'>光伏</span></td>
+<td style="text-align:right">1.6924</td>
+<td style="text-align:right;color:#4ade80">+1.94%</td>
 <td style="text-align:right">50.0%</td>
 <td style="font-size:11px;color:#8892a8">沙特掉出前7</td>
 </tr>
 <tr>
-<td style="white-space:nowrap">2026-07-29</td><td><span class='badge'>钢铁</span></td><td><span class='badge'>酒</span></td>
-<td style="font-size:12px"><span class='badge'>钢铁</span>, <span class='badge'>沙特</span></td>
-<td style="text-align:right">1.9384</td>
-<td style="text-align:right;color:#4ade80">+2.16%</td>
+<td style="white-space:nowrap">2026-08-03</td><td><span class='badge'>家电</span></td><td><span class='badge'>教育</span></td>
+<td style="font-size:12px"><span class='badge'>家电</span>, <span class='badge'>沙特</span></td>
+<td style="text-align:right">1.6603</td>
+<td style="text-align:right;color:#4ade80">+5.85%</td>
 <td style="text-align:right">50.0%</td>
-<td style="font-size:11px;color:#8892a8">酒掉出前7</td>
+<td style="font-size:11px;color:#8892a8">教育掉出前7</td>
 </tr>
 <tr>
-<td style="white-space:nowrap">2026-07-02</td><td><span class='badge'>沙特</span></td><td><span class='badge'>中药</span></td>
-<td style="font-size:12px"><span class='badge'>酒</span>, <span class='badge'>沙特</span></td>
-<td style="text-align:right">1.8974</td>
-<td style="text-align:right;color:#f87171">-9.01%</td>
+<td style="white-space:nowrap">2026-07-22</td><td><span class='badge'>教育</span></td><td><span class='badge'>自由现金流</span></td>
+<td style="font-size:12px"><span class='badge'>教育</span>, <span class='badge'>沙特</span></td>
+<td style="text-align:right">1.5685</td>
+<td style="text-align:right;color:#4ade80">+1.81%</td>
+<td style="text-align:right">50.0%</td>
+<td style="font-size:11px;color:#8892a8">自由现金流掉出前7</td>
+</tr>
+<tr>
+<td style="white-space:nowrap">2026-07-03</td><td><span class='badge'>自由现金流</span></td><td><span class='badge'>中药</span></td>
+<td style="font-size:12px"><span class='badge'>自由现金流</span>, <span class='badge'>沙特</span></td>
+<td style="text-align:right">1.5407</td>
+<td style="text-align:right;color:#4ade80">+0.92%</td>
 <td style="text-align:right">50.0%</td>
 <td style="font-size:11px;color:#8892a8">中药掉出前7</td>
 </tr>
 <tr>
-<td style="white-space:nowrap">2026-04-22</td><td><span class='badge'>中药</span></td><td><span class='badge'>汽车</span></td>
-<td style="font-size:12px"><span class='badge'>酒</span>, <span class='badge'>中药</span></td>
-<td style="text-align:right">2.0853</td>
-<td style="text-align:right;color:#4ade80">+0.95%</td>
+<td style="white-space:nowrap">2026-07-01</td><td><span class='badge'>沙特</span></td><td><span class='badge'>标普500</span></td>
+<td style="font-size:12px"><span class='badge'>中药</span>, <span class='badge'>沙特</span></td>
+<td style="text-align:right">1.5267</td>
+<td style="text-align:right;color:#f87171">-0.59%</td>
 <td style="text-align:right">50.0%</td>
-<td style="font-size:11px;color:#8892a8">汽车掉出前7</td>
+<td style="font-size:11px;color:#8892a8">标普500掉出前7</td>
 </tr>
 <tr>
-<td style="white-space:nowrap">2026-04-09</td><td><span class='badge'>酒</span>, <span class='badge'>汽车</span></td><td><span class='badge'>电力</span>, <span class='badge'>豆粕</span></td>
-<td style="font-size:12px"><span class='badge'>酒</span>, <span class='badge'>汽车</span></td>
-<td style="text-align:right">2.0656</td>
-<td style="text-align:right;color:#f87171">-0.38%</td>
-<td style="text-align:right">100.0%</td>
-<td style="font-size:11px;color:#8892a8">电力掉出前7; 豆粕掉出前7</td>
+<td style="white-space:nowrap">2026-06-09</td><td><span class='badge'>标普500</span></td><td><span class='badge'>教育</span></td>
+<td style="font-size:12px"><span class='badge'>中药</span>, <span class='badge'>标普500</span></td>
+<td style="text-align:right">1.5357</td>
+<td style="text-align:right;color:#f87171">-4.55%</td>
+<td style="text-align:right">50.0%</td>
+<td style="font-size:11px;color:#8892a8">教育掉出前7</td>
 </tr>
 <tr>
-<td style="white-space:nowrap">2026-04-01</td><td><span class='badge'>电力</span></td><td><span class='badge'>标普消费</span></td>
-<td style="font-size:12px"><span class='badge'>电力</span>, <span class='badge'>豆粕</span></td>
-<td style="text-align:right">2.0736</td>
-<td style="text-align:right;color:#f87171">-2.06%</td>
+<td style="white-space:nowrap">2026-06-02</td><td><span class='badge'>教育</span></td><td><span class='badge'>恒生消费</span></td>
+<td style="font-size:12px"><span class='badge'>中药</span>, <span class='badge'>教育</span></td>
+<td style="text-align:right">1.6089</td>
+<td style="text-align:right;color:#f87171">-3.44%</td>
+<td style="text-align:right">50.0%</td>
+<td style="font-size:11px;color:#8892a8">恒生消费掉出前7</td>
+</tr>
+<tr>
+<td style="white-space:nowrap">2026-05-06</td><td><span class='badge'>恒生消费</span></td><td><span class='badge'>标普消费</span></td>
+<td style="font-size:12px"><span class='badge'>中药</span>, <span class='badge'>恒生消费</span></td>
+<td style="text-align:right">1.6663</td>
+<td style="text-align:right;color:#4ade80">+0.78%</td>
 <td style="text-align:right">50.0%</td>
 <td style="font-size:11px;color:#8892a8">标普消费掉出前7</td>
 </tr>
 <tr>
+<td style="white-space:nowrap">2026-04-14</td><td><span class='badge'>中药</span></td><td><span class='badge'>券商</span></td>
+<td style="font-size:12px"><span class='badge'>中药</span>, <span class='badge'>标普消费</span></td>
+<td style="text-align:right">1.6534</td>
+<td style="text-align:right;color:#4ade80">+2.93%</td>
+<td style="text-align:right">50.0%</td>
+<td style="font-size:11px;color:#8892a8">券商掉出前7</td>
+</tr>
+<tr>
+<td style="white-space:nowrap">2026-04-09</td><td><span class='badge'>券商</span></td><td><span class='badge'>豆粕</span></td>
+<td style="font-size:12px"><span class='badge'>券商</span>, <span class='badge'>标普消费</span></td>
+<td style="text-align:right">1.6063</td>
+<td style="text-align:right;color:#f87171">-1.59%</td>
+<td style="text-align:right">50.0%</td>
+<td style="font-size:11px;color:#8892a8">豆粕掉出前7</td>
+</tr>
+<tr>
 <td style="white-space:nowrap">2026-03-26</td><td><span class='badge'>豆粕</span></td><td><span class='badge'>电力</span></td>
 <td style="font-size:12px"><span class='badge'>标普消费</span>, <span class='badge'>豆粕</span></td>
-<td style="text-align:right">2.1171</td>
+<td style="text-align:right">1.6322</td>
 <td style="text-align:right;color:#4ade80">+1.40%</td>
 <td style="text-align:right">50.0%</td>
 <td style="font-size:11px;color:#8892a8">电力掉出前7</td>
@@ -155,47 +267,31 @@ tr.latest td{background:rgba(56,189,248,0.08);border-color:#38bdf8;font-weight:5
 <tr>
 <td style="white-space:nowrap">2026-03-24</td><td><span class='badge'>标普消费</span></td><td><span class='badge'>自由现金流</span></td>
 <td style="font-size:12px"><span class='badge'>电力</span>, <span class='badge'>标普消费</span></td>
-<td style="text-align:right">2.0878</td>
-<td style="text-align:right;color:#f87171">-0.18%</td>
+<td style="text-align:right">1.6096</td>
+<td style="text-align:right;color:#f87171">-1.28%</td>
 <td style="text-align:right">50.0%</td>
 <td style="font-size:11px;color:#8892a8">自由现金流掉出前7</td>
 </tr>
 <tr>
-<td style="white-space:nowrap">2026-03-19</td><td><span class='badge'>电力</span></td><td><span class='badge'>中韩半导体</span></td>
+<td style="white-space:nowrap">2026-03-17</td><td><span class='badge'>电力</span></td><td><span class='badge'>银行</span></td>
 <td style="font-size:12px"><span class='badge'>自由现金流</span>, <span class='badge'>电力</span></td>
-<td style="text-align:right">2.0915</td>
-<td style="text-align:right;color:#f87171">-1.96%</td>
-<td style="text-align:right">50.0%</td>
-<td style="font-size:11px;color:#8892a8">中韩半导体掉出前7</td>
-</tr>
-<tr>
-<td style="white-space:nowrap">2026-03-18</td><td><span class='badge'>中韩半导体</span></td><td><span class='badge'>钢铁</span></td>
-<td style="font-size:12px"><span class='badge'>自由现金流</span>, <span class='badge'>中韩半导体</span></td>
-<td style="text-align:right">2.1332</td>
-<td style="text-align:right;color:#f87171">-0.62%</td>
-<td style="text-align:right">50.0%</td>
-<td style="font-size:11px;color:#8892a8">钢铁掉出前7</td>
-</tr>
-<tr>
-<td style="white-space:nowrap">2026-03-17</td><td><span class='badge'>钢铁</span></td><td><span class='badge'>银行</span></td>
-<td style="font-size:12px"><span class='badge'>自由现金流</span>, <span class='badge'>钢铁</span></td>
-<td style="text-align:right">2.1466</td>
-<td style="text-align:right;color:#f87171">-0.23%</td>
+<td style="text-align:right">1.6305</td>
+<td style="text-align:right;color:#4ade80">+0.28%</td>
 <td style="text-align:right">50.0%</td>
 <td style="font-size:11px;color:#8892a8">银行掉出前7</td>
 </tr>
 <tr>
-<td style="white-space:nowrap">2026-03-11</td><td><span class='badge'>自由现金流</span></td><td><span class='badge'>中韩半导体</span></td>
+<td style="white-space:nowrap">2026-03-06</td><td><span class='badge'>自由现金流</span></td><td><span class='badge'>中韩半导体</span></td>
 <td style="font-size:12px"><span class='badge'>自由现金流</span>, <span class='badge'>银行</span></td>
-<td style="text-align:right">2.1516</td>
-<td style="text-align:right;color:#4ade80">+3.55%</td>
+<td style="text-align:right">1.6260</td>
+<td style="text-align:right;color:#4ade80">+4.57%</td>
 <td style="text-align:right">50.0%</td>
 <td style="font-size:11px;color:#8892a8">中韩半导体掉出前7</td>
 </tr>
 <tr>
 <td style="white-space:nowrap">2026-03-03</td><td><span class='badge'>中韩半导体</span></td><td><span class='badge'>石油</span></td>
 <td style="font-size:12px"><span class='badge'>银行</span>, <span class='badge'>中韩半导体</span></td>
-<td style="text-align:right">2.0778</td>
+<td style="text-align:right">1.5550</td>
 <td style="text-align:right;color:#4ade80">+4.43%</td>
 <td style="text-align:right">50.0%</td>
 <td style="font-size:11px;color:#8892a8">石油掉出前7</td>
@@ -203,39 +299,39 @@ tr.latest td{background:rgba(56,189,248,0.08);border-color:#38bdf8;font-weight:5
 <tr>
 <td style="white-space:nowrap">2026-03-02</td><td><span class='badge'>银行</span></td><td><span class='badge'>家电</span></td>
 <td style="font-size:12px"><span class='badge'>银行</span>, <span class='badge'>石油</span></td>
-<td style="text-align:right">1.9896</td>
+<td style="text-align:right">1.4890</td>
 <td style="text-align:right;color:#4ade80">+9.91%</td>
 <td style="text-align:right">50.0%</td>
 <td style="font-size:11px;color:#8892a8">家电掉出前7</td>
 </tr>
 <tr>
-<td style="white-space:nowrap">2026-02-06</td><td><span class='badge'>石油</span></td><td><span class='badge'>德国</span></td>
+<td style="white-space:nowrap">2026-02-06</td><td><span class='badge'>石油</span></td><td><span class='badge'>银行</span></td>
 <td style="font-size:12px"><span class='badge'>家电</span>, <span class='badge'>石油</span></td>
-<td style="text-align:right">1.8103</td>
-<td style="text-align:right;color:#f87171">-1.04%</td>
+<td style="text-align:right">1.3548</td>
+<td style="text-align:right;color:#4ade80">+0.35%</td>
 <td style="text-align:right">50.0%</td>
-<td style="font-size:11px;color:#8892a8">德国掉出前7</td>
+<td style="font-size:11px;color:#8892a8">银行掉出前7</td>
 </tr>
 <tr>
-<td style="white-space:nowrap">2026-02-04</td><td><span class='badge'>家电</span></td><td><span class='badge'>有色</span></td>
-<td style="font-size:12px"><span class='badge'>家电</span>, <span class='badge'>德国</span></td>
-<td style="text-align:right">1.8293</td>
-<td style="text-align:right;color:#4ade80">+4.77%</td>
+<td style="white-space:nowrap">2026-02-04</td><td><span class='badge'>银行</span></td><td><span class='badge'>有色</span></td>
+<td style="font-size:12px"><span class='badge'>银行</span>, <span class='badge'>家电</span></td>
+<td style="text-align:right">1.3500</td>
+<td style="text-align:right;color:#4ade80">+0.19%</td>
 <td style="text-align:right">50.0%</td>
 <td style="font-size:11px;color:#8892a8">有色掉出前7</td>
 </tr>
 <tr>
-<td style="white-space:nowrap">2026-02-02</td><td><span class='badge'>德国</span></td><td><span class='badge'>酒</span></td>
-<td style="font-size:12px"><span class='badge'>德国</span>, <span class='badge'>有色</span></td>
-<td style="text-align:right">1.7460</td>
-<td style="text-align:right;color:#f87171">-1.75%</td>
+<td style="white-space:nowrap">2026-01-30</td><td><span class='badge'>家电</span></td><td><span class='badge'>酒</span></td>
+<td style="font-size:12px"><span class='badge'>家电</span>, <span class='badge'>有色</span></td>
+<td style="text-align:right">1.3474</td>
+<td style="text-align:right;color:#4ade80">+1.33%</td>
 <td style="text-align:right">50.0%</td>
 <td style="font-size:11px;color:#8892a8">酒掉出前7</td>
 </tr>
 <tr>
 <td style="white-space:nowrap">2026-01-08</td><td><span class='badge'>酒</span></td><td><span class='badge'>标普生物科技</span></td>
 <td style="font-size:12px"><span class='badge'>酒</span>, <span class='badge'>有色</span></td>
-<td style="text-align:right">1.7772</td>
+<td style="text-align:right">1.3297</td>
 <td style="text-align:right;color:#4ade80">+6.06%</td>
 <td style="text-align:right">50.0%</td>
 <td style="font-size:11px;color:#8892a8">标普生物科技掉出前7</td>
@@ -243,31 +339,31 @@ tr.latest td{background:rgba(56,189,248,0.08);border-color:#38bdf8;font-weight:5
 <tr>
 <td style="white-space:nowrap">2025-12-16</td><td><span class='badge'>有色</span></td><td><span class='badge'>石油</span></td>
 <td style="font-size:12px"><span class='badge'>标普生物科技</span>, <span class='badge'>有色</span></td>
-<td style="text-align:right">1.6756</td>
-<td style="text-align:right;color:#f87171">-0.38%</td>
+<td style="text-align:right">1.2537</td>
+<td style="text-align:right;color:#f87171">-1.06%</td>
 <td style="text-align:right">50.0%</td>
 <td style="font-size:11px;color:#8892a8">石油掉出前7</td>
 </tr>
 <tr>
-<td style="white-space:nowrap">2025-12-02</td><td><span class='badge'>标普生物科技</span></td><td><span class='badge'>有色</span></td>
+<td style="white-space:nowrap">2025-12-03</td><td><span class='badge'>标普生物科技</span></td><td><span class='badge'>标普消费</span></td>
 <td style="font-size:12px"><span class='badge'>石油</span>, <span class='badge'>标普生物科技</span></td>
-<td style="text-align:right">1.6819</td>
-<td style="text-align:right;color:#4ade80">+2.42%</td>
+<td style="text-align:right">1.2671</td>
+<td style="text-align:right;color:#4ade80">+2.02%</td>
 <td style="text-align:right">50.0%</td>
-<td style="font-size:11px;color:#8892a8">有色掉出前7</td>
+<td style="font-size:11px;color:#8892a8">标普消费掉出前7</td>
 </tr>
 <tr>
-<td style="white-space:nowrap">2025-11-27</td><td><span class='badge'>有色</span></td><td><span class='badge'>电力</span></td>
-<td style="font-size:12px"><span class='badge'>石油</span>, <span class='badge'>有色</span></td>
-<td style="text-align:right">1.6422</td>
-<td style="text-align:right;color:#f87171">-0.25%</td>
+<td style="white-space:nowrap">2025-11-28</td><td><span class='badge'>标普消费</span></td><td><span class='badge'>电力</span></td>
+<td style="font-size:12px"><span class='badge'>石油</span>, <span class='badge'>标普消费</span></td>
+<td style="text-align:right">1.2420</td>
+<td style="text-align:right;color:#4ade80">+0.45%</td>
 <td style="text-align:right">50.0%</td>
 <td style="font-size:11px;color:#8892a8">电力掉出前7</td>
 </tr>
 <tr>
 <td style="white-space:nowrap">2025-11-25</td><td><span class='badge'>石油</span></td><td><span class='badge'>光伏</span></td>
 <td style="font-size:12px"><span class='badge'>电力</span>, <span class='badge'>石油</span></td>
-<td style="text-align:right">1.6463</td>
+<td style="text-align:right">1.2365</td>
 <td style="text-align:right;color:#4ade80">+1.14%</td>
 <td style="text-align:right">50.0%</td>
 <td style="font-size:11px;color:#8892a8">光伏掉出前7</td>
@@ -275,7 +371,7 @@ tr.latest td{background:rgba(56,189,248,0.08);border-color:#38bdf8;font-weight:5
 <tr>
 <td style="white-space:nowrap">2025-11-21</td><td><span class='badge'>电力</span>, <span class='badge'>光伏</span></td><td><span class='badge'>标普500</span>, <span class='badge'>纳指</span></td>
 <td style="font-size:12px"><span class='badge'>光伏</span>, <span class='badge'>电力</span></td>
-<td style="text-align:right">1.6277</td>
+<td style="text-align:right">1.2225</td>
 <td style="text-align:right;color:#f87171">-3.32%</td>
 <td style="text-align:right">100.0%</td>
 <td style="font-size:11px;color:#8892a8">标普500掉出前7; 纳指掉出前7</td>
@@ -283,7 +379,7 @@ tr.latest td{background:rgba(56,189,248,0.08);border-color:#38bdf8;font-weight:5
 <tr>
 <td style="white-space:nowrap">2025-11-17</td><td><span class='badge'>标普500</span></td><td><span class='badge'>标普消费</span></td>
 <td style="font-size:12px"><span class='badge'>标普500</span>, <span class='badge'>纳指</span></td>
-<td style="text-align:right">1.6836</td>
+<td style="text-align:right">1.2645</td>
 <td style="text-align:right;color:#f87171">-1.38%</td>
 <td style="text-align:right">50.0%</td>
 <td style="font-size:11px;color:#8892a8">标普消费掉出前7</td>
@@ -291,7 +387,7 @@ tr.latest td{background:rgba(56,189,248,0.08);border-color:#38bdf8;font-weight:5
 <tr>
 <td style="white-space:nowrap">2025-11-10</td><td><span class='badge'>纳指</span></td><td><span class='badge'>标普生物科技</span></td>
 <td style="font-size:12px"><span class='badge'>标普消费</span>, <span class='badge'>纳指</span></td>
-<td style="text-align:right">1.7071</td>
+<td style="text-align:right">1.2821</td>
 <td style="text-align:right;color:#4ade80">+0.15%</td>
 <td style="text-align:right">50.0%</td>
 <td style="font-size:11px;color:#8892a8">标普生物科技掉出前7</td>
@@ -299,7 +395,7 @@ tr.latest td{background:rgba(56,189,248,0.08);border-color:#38bdf8;font-weight:5
 <tr>
 <td style="white-space:nowrap">2025-11-07</td><td><span class='badge'>标普消费</span></td><td><span class='badge'>中韩半导体</span></td>
 <td style="font-size:12px"><span class='badge'>标普生物科技</span>, <span class='badge'>标普消费</span></td>
-<td style="text-align:right">1.7045</td>
+<td style="text-align:right">1.2802</td>
 <td style="text-align:right;color:#4ade80">+2.13%</td>
 <td style="text-align:right">50.0%</td>
 <td style="font-size:11px;color:#8892a8">中韩半导体掉出前7</td>
@@ -307,15 +403,15 @@ tr.latest td{background:rgba(56,189,248,0.08);border-color:#38bdf8;font-weight:5
 <tr>
 <td style="white-space:nowrap">2025-11-05</td><td><span class='badge'>标普生物科技</span>, <span class='badge'>中韩半导体</span></td><td><span class='badge'>标普消费</span>, <span class='badge'>黄金</span></td>
 <td style="font-size:12px"><span class='badge'>中韩半导体</span>, <span class='badge'>标普生物科技</span></td>
-<td style="text-align:right">1.6690</td>
-<td style="text-align:right;color:#f87171">-0.53%</td>
+<td style="text-align:right">1.2535</td>
+<td style="text-align:right;color:#f87171">-0.55%</td>
 <td style="text-align:right">100.0%</td>
 <td style="font-size:11px;color:#8892a8">标普消费掉出前7; 黄金掉出前7</td>
 </tr>
 <tr>
 <td style="white-space:nowrap">2025-10-29</td><td><span class='badge'>黄金</span></td><td><span class='badge'>标普500</span></td>
 <td style="font-size:12px"><span class='badge'>标普消费</span>, <span class='badge'>黄金</span></td>
-<td style="text-align:right">1.6778</td>
+<td style="text-align:right">1.2604</td>
 <td style="text-align:right;color:#4ade80">+2.76%</td>
 <td style="text-align:right">50.0%</td>
 <td style="font-size:11px;color:#8892a8">标普500掉出前7</td>
@@ -323,7 +419,7 @@ tr.latest td{background:rgba(56,189,248,0.08);border-color:#38bdf8;font-weight:5
 <tr>
 <td style="white-space:nowrap">2025-10-21</td><td><span class='badge'>标普消费</span></td><td><span class='badge'>汽车</span></td>
 <td style="font-size:12px"><span class='badge'>标普消费</span>, <span class='badge'>标普500</span></td>
-<td style="text-align:right">1.6327</td>
+<td style="text-align:right">1.2265</td>
 <td style="text-align:right;color:#4ade80">+0.80%</td>
 <td style="text-align:right">50.0%</td>
 <td style="font-size:11px;color:#8892a8">汽车掉出前7</td>
@@ -331,7 +427,7 @@ tr.latest td{background:rgba(56,189,248,0.08);border-color:#38bdf8;font-weight:5
 <tr>
 <td style="white-space:nowrap">2025-10-14</td><td><span class='badge'>汽车</span></td><td><span class='badge'>锂电池</span></td>
 <td style="font-size:12px"><span class='badge'>汽车</span>, <span class='badge'>标普500</span></td>
-<td style="text-align:right">1.6198</td>
+<td style="text-align:right">1.2168</td>
 <td style="text-align:right;color:#f87171">-2.71%</td>
 <td style="text-align:right">50.0%</td>
 <td style="font-size:11px;color:#8892a8">锂电池掉出前7</td>
@@ -339,55 +435,55 @@ tr.latest td{background:rgba(56,189,248,0.08);border-color:#38bdf8;font-weight:5
 <tr>
 <td style="white-space:nowrap">2025-10-10</td><td><span class='badge'>锂电池</span></td><td><span class='badge'>黄金</span></td>
 <td style="font-size:12px"><span class='badge'>锂电池</span>, <span class='badge'>标普500</span></td>
-<td style="text-align:right">1.6649</td>
-<td style="text-align:right;color:#4ade80">+1.96%</td>
+<td style="text-align:right">1.2507</td>
+<td style="text-align:right;color:#4ade80">+1.97%</td>
 <td style="text-align:right">50.0%</td>
 <td style="font-size:11px;color:#8892a8">黄金掉出前7</td>
 </tr>
 <tr>
-<td style="white-space:nowrap">2025-09-30</td><td><span class='badge'>黄金</span>, <span class='badge'>标普500</span></td><td><span class='badge'>酒</span>, <span class='badge'>旅游</span></td>
+<td style="white-space:nowrap">2025-09-30</td><td><span class='badge'>黄金</span></td><td><span class='badge'>旅游</span></td>
 <td style="font-size:12px"><span class='badge'>标普500</span>, <span class='badge'>黄金</span></td>
-<td style="text-align:right">1.6329</td>
-<td style="text-align:right;color:#f87171">-0.40%</td>
-<td style="text-align:right">100.0%</td>
-<td style="font-size:11px;color:#8892a8">酒掉出前7; 旅游掉出前7</td>
-</tr>
-<tr>
-<td style="white-space:nowrap">2025-09-24</td><td><span class='badge'>旅游</span></td><td><span class='badge'>通信</span></td>
-<td style="font-size:12px"><span class='badge'>酒</span>, <span class='badge'>旅游</span></td>
-<td style="text-align:right">1.6394</td>
-<td style="text-align:right;color:#4ade80">+1.00%</td>
+<td style="text-align:right">1.2265</td>
+<td style="text-align:right;color:#4ade80">+0.28%</td>
 <td style="text-align:right">50.0%</td>
-<td style="font-size:11px;color:#8892a8">通信掉出前7</td>
+<td style="font-size:11px;color:#8892a8">旅游掉出前7</td>
 </tr>
 <tr>
-<td style="white-space:nowrap">2025-09-17</td><td><span class='badge'>酒</span></td><td><span class='badge'>家电</span></td>
-<td style="font-size:12px"><span class='badge'>通信</span>, <span class='badge'>酒</span></td>
-<td style="text-align:right">1.6233</td>
-<td style="text-align:right;color:#4ade80">+4.47%</td>
+<td style="white-space:nowrap">2025-09-25</td><td><span class='badge'>标普500</span></td><td><span class='badge'>豆粕</span></td>
+<td style="font-size:12px"><span class='badge'>旅游</span>, <span class='badge'>标普500</span></td>
+<td style="text-align:right">1.2231</td>
+<td style="text-align:right;color:#4ade80">+0.01%</td>
+<td style="text-align:right">50.0%</td>
+<td style="font-size:11px;color:#8892a8">豆粕掉出前7</td>
+</tr>
+<tr>
+<td style="white-space:nowrap">2025-09-24</td><td><span class='badge'>旅游</span>, <span class='badge'>豆粕</span></td><td><span class='badge'>自由现金流</span>, <span class='badge'>通信</span></td>
+<td style="font-size:12px"><span class='badge'>旅游</span>, <span class='badge'>豆粕</span></td>
+<td style="text-align:right">1.2230</td>
+<td style="text-align:right;color:#4ade80">+0.84%</td>
+<td style="text-align:right">100.0%</td>
+<td style="font-size:11px;color:#8892a8">自由现金流掉出前7; 通信掉出前7</td>
+</tr>
+<tr>
+<td style="white-space:nowrap">2025-09-17</td><td><span class='badge'>通信</span></td><td><span class='badge'>家电</span></td>
+<td style="font-size:12px"><span class='badge'>自由现金流</span>, <span class='badge'>通信</span></td>
+<td style="text-align:right">1.2128</td>
+<td style="text-align:right;color:#4ade80">+3.44%</td>
 <td style="text-align:right">50.0%</td>
 <td style="font-size:11px;color:#8892a8">家电掉出前7</td>
 </tr>
 <tr>
 <td style="white-space:nowrap">2025-09-05</td><td><span class='badge'>家电</span></td><td><span class='badge'>标普500</span></td>
-<td style="font-size:12px"><span class='badge'>通信</span>, <span class='badge'>家电</span></td>
-<td style="text-align:right">1.5538</td>
-<td style="text-align:right;color:#4ade80">+10.69%</td>
+<td style="font-size:12px"><span class='badge'>自由现金流</span>, <span class='badge'>家电</span></td>
+<td style="text-align:right">1.1724</td>
+<td style="text-align:right;color:#4ade80">+0.85%</td>
 <td style="text-align:right">50.0%</td>
 <td style="font-size:11px;color:#8892a8">标普500掉出前7</td>
 </tr>
 <tr>
-<td style="white-space:nowrap">2025-08-21</td><td><span class='badge'>通信</span></td><td><span class='badge'>自由现金流</span></td>
-<td style="font-size:12px"><span class='badge'>通信</span>, <span class='badge'>标普500</span></td>
-<td style="text-align:right">1.4037</td>
-<td style="text-align:right;color:#f87171">-0.14%</td>
-<td style="text-align:right">50.0%</td>
-<td style="font-size:11px;color:#8892a8">自由现金流掉出前7</td>
-</tr>
-<tr>
 <td style="white-space:nowrap">2025-08-20</td><td><span class='badge'>自由现金流</span></td><td><span class='badge'>农业</span></td>
 <td style="font-size:12px"><span class='badge'>自由现金流</span>, <span class='badge'>标普500</span></td>
-<td style="text-align:right">1.4057</td>
+<td style="text-align:right">1.1625</td>
 <td style="text-align:right;color:#4ade80">+0.42%</td>
 <td style="text-align:right">50.0%</td>
 <td style="font-size:11px;color:#8892a8">农业掉出前7</td>
@@ -395,7 +491,7 @@ tr.latest td{background:rgba(56,189,248,0.08);border-color:#38bdf8;font-weight:5
 <tr>
 <td style="white-space:nowrap">2025-08-14</td><td><span class='badge'>农业</span></td><td><span class='badge'>港股创新药</span></td>
 <td style="font-size:12px"><span class='badge'>农业</span>, <span class='badge'>标普500</span></td>
-<td style="text-align:right">1.3998</td>
+<td style="text-align:right">1.1576</td>
 <td style="text-align:right;color:#4ade80">+0.12%</td>
 <td style="text-align:right">50.0%</td>
 <td style="font-size:11px;color:#8892a8">港股创新药掉出前7</td>
@@ -403,95 +499,103 @@ tr.latest td{background:rgba(56,189,248,0.08);border-color:#38bdf8;font-weight:5
 <tr>
 <td style="white-space:nowrap">2025-08-13</td><td><span class='badge'>港股创新药</span></td><td><span class='badge'>自由现金流</span></td>
 <td style="font-size:12px"><span class='badge'>港股创新药</span>, <span class='badge'>标普500</span></td>
-<td style="text-align:right">1.3981</td>
-<td style="text-align:right;color:#4ade80">+1.47%</td>
+<td style="text-align:right">1.1562</td>
+<td style="text-align:right;color:#4ade80">+1.44%</td>
 <td style="text-align:right">50.0%</td>
 <td style="font-size:11px;color:#8892a8">自由现金流掉出前7</td>
 </tr>
 <tr>
-<td style="white-space:nowrap">2025-07-30</td><td><span class='badge'>标普500</span></td><td><span class='badge'>纳指科技</span></td>
+<td style="white-space:nowrap">2025-07-28</td><td><span class='badge'>标普500</span></td><td><span class='badge'>银行</span></td>
 <td style="font-size:12px"><span class='badge'>自由现金流</span>, <span class='badge'>标普500</span></td>
-<td style="text-align:right">1.3778</td>
-<td style="text-align:right;color:#4ade80">+0.02%</td>
-<td style="text-align:right">50.0%</td>
-<td style="font-size:11px;color:#8892a8">纳指科技掉出前7</td>
-</tr>
-<tr>
-<td style="white-space:nowrap">2025-07-28</td><td><span class='badge'>自由现金流</span></td><td><span class='badge'>银行</span></td>
-<td style="font-size:12px"><span class='badge'>自由现金流</span>, <span class='badge'>纳指科技</span></td>
-<td style="text-align:right">1.3775</td>
-<td style="text-align:right;color:#4ade80">+0.56%</td>
+<td style="text-align:right">1.1399</td>
+<td style="text-align:right;color:#f87171">-0.85%</td>
 <td style="text-align:right">50.0%</td>
 <td style="font-size:11px;color:#8892a8">银行掉出前7</td>
 </tr>
 <tr>
-<td style="white-space:nowrap">2025-07-25</td><td><span class='badge'>纳指科技</span></td><td><span class='badge'>香港证券</span></td>
-<td style="font-size:12px"><span class='badge'>银行</span>, <span class='badge'>纳指科技</span></td>
-<td style="text-align:right">1.3698</td>
-<td style="text-align:right;color:#4ade80">+2.11%</td>
+<td style="white-space:nowrap">2025-07-21</td><td><span class='badge'>自由现金流</span></td><td><span class='badge'>有色</span></td>
+<td style="font-size:12px"><span class='badge'>自由现金流</span>, <span class='badge'>银行</span></td>
+<td style="text-align:right">1.1496</td>
+<td style="text-align:right;color:#4ade80">+0.74%</td>
+<td style="text-align:right">50.0%</td>
+<td style="font-size:11px;color:#8892a8">有色掉出前7</td>
+</tr>
+<tr>
+<td style="white-space:nowrap">2025-07-16</td><td><span class='badge'>有色</span></td><td><span class='badge'>日经</span></td>
+<td style="font-size:12px"><span class='badge'>银行</span>, <span class='badge'>有色</span></td>
+<td style="text-align:right">1.1412</td>
+<td style="text-align:right;color:#f87171">-0.72%</td>
+<td style="text-align:right">50.0%</td>
+<td style="font-size:11px;color:#8892a8">日经掉出前7</td>
+</tr>
+<tr>
+<td style="white-space:nowrap">2025-07-11</td><td><span class='badge'>日经</span></td><td><span class='badge'>石油</span></td>
+<td style="font-size:12px"><span class='badge'>银行</span>, <span class='badge'>日经</span></td>
+<td style="text-align:right">1.1495</td>
+<td style="text-align:right;color:#4ade80">+0.20%</td>
+<td style="text-align:right">50.0%</td>
+<td style="font-size:11px;color:#8892a8">石油掉出前7</td>
+</tr>
+<tr>
+<td style="white-space:nowrap">2025-07-09</td><td><span class='badge'>石油</span></td><td><span class='badge'>香港证券</span></td>
+<td style="font-size:12px"><span class='badge'>银行</span>, <span class='badge'>石油</span></td>
+<td style="text-align:right">1.1471</td>
+<td style="text-align:right;color:#4ade80">+4.52%</td>
 <td style="text-align:right">50.0%</td>
 <td style="font-size:11px;color:#8892a8">香港证券掉出前7</td>
 </tr>
 <tr>
-<td style="white-space:nowrap">2025-07-22</td><td><span class='badge'>香港证券</span></td><td><span class='badge'>酒</span></td>
+<td style="white-space:nowrap">2025-07-01</td><td><span class='badge'>香港证券</span></td><td><span class='badge'>酒</span></td>
 <td style="font-size:12px"><span class='badge'>银行</span>, <span class='badge'>香港证券</span></td>
-<td style="text-align:right">1.3416</td>
-<td style="text-align:right;color:#4ade80">+1.26%</td>
+<td style="text-align:right">1.0975</td>
+<td style="text-align:right;color:#4ade80">+0.52%</td>
 <td style="text-align:right">50.0%</td>
 <td style="font-size:11px;color:#8892a8">酒掉出前7</td>
 </tr>
 <tr>
-<td style="white-space:nowrap">2025-06-26</td><td><span class='badge'>银行</span></td><td><span class='badge'>电力</span></td>
+<td style="white-space:nowrap">2025-06-27</td><td><span class='badge'>银行</span></td><td><span class='badge'>电力</span></td>
 <td style="font-size:12px"><span class='badge'>银行</span>, <span class='badge'>酒</span></td>
-<td style="text-align:right">1.3248</td>
-<td style="text-align:right;color:#4ade80">+0.72%</td>
+<td style="text-align:right">1.0919</td>
+<td style="text-align:right;color:#4ade80">+0.37%</td>
 <td style="text-align:right">50.0%</td>
 <td style="font-size:11px;color:#8892a8">电力掉出前7</td>
 </tr>
 <tr>
 <td style="white-space:nowrap">2025-06-16</td><td><span class='badge'>酒</span></td><td><span class='badge'>黄金</span></td>
 <td style="font-size:12px"><span class='badge'>酒</span>, <span class='badge'>电力</span></td>
-<td style="text-align:right">1.3154</td>
-<td style="text-align:right;color:#4ade80">+1.55%</td>
+<td style="text-align:right">1.0878</td>
+<td style="text-align:right;color:#4ade80">+3.21%</td>
 <td style="text-align:right">50.0%</td>
 <td style="font-size:11px;color:#8892a8">黄金掉出前7</td>
 </tr>
 <tr>
-<td style="white-space:nowrap">2025-05-13</td><td><span class='badge'>电力</span></td><td><span class='badge'>农业</span></td>
+<td style="white-space:nowrap">2025-05-15</td><td><span class='badge'>电力</span></td><td><span class='badge'>农业</span></td>
 <td style="font-size:12px"><span class='badge'>电力</span>, <span class='badge'>黄金</span></td>
-<td style="text-align:right">1.2953</td>
-<td style="text-align:right;color:#f87171">-2.24%</td>
+<td style="text-align:right">1.0540</td>
+<td style="text-align:right;color:#f87171">-2.30%</td>
 <td style="text-align:right">50.0%</td>
 <td style="font-size:11px;color:#8892a8">农业掉出前7</td>
 </tr>
 <tr>
-<td style="white-space:nowrap">2025-05-06</td><td><span class='badge'>农业</span></td><td><span class='badge'>酒</span></td>
+<td style="white-space:nowrap">2025-04-15</td><td><span class='badge'>农业</span></td><td><span class='badge'>有色</span></td>
 <td style="font-size:12px"><span class='badge'>农业</span>, <span class='badge'>黄金</span></td>
-<td style="text-align:right">1.3250</td>
-<td style="text-align:right;color:#4ade80">+1.23%</td>
-<td style="text-align:right">50.0%</td>
-<td style="font-size:11px;color:#8892a8">酒掉出前7</td>
-</tr>
-<tr>
-<td style="white-space:nowrap">2025-04-15</td><td><span class='badge'>酒</span></td><td><span class='badge'>有色</span></td>
-<td style="font-size:12px"><span class='badge'>酒</span>, <span class='badge'>黄金</span></td>
-<td style="text-align:right">1.3089</td>
-<td style="text-align:right;color:#f87171">-0.39%</td>
+<td style="text-align:right">1.0788</td>
+<td style="text-align:right;color:#f87171">-0.38%</td>
 <td style="text-align:right">50.0%</td>
 <td style="font-size:11px;color:#8892a8">有色掉出前7</td>
 </tr>
 <tr>
 <td style="white-space:nowrap">2025-04-03</td><td><span class='badge'>有色</span></td><td><span class='badge'>恒生指数</span></td>
 <td style="font-size:12px"><span class='badge'>黄金</span>, <span class='badge'>有色</span></td>
-<td style="text-align:right">1.3140</td>
-<td style="text-align:right;color:#4ade80">+0.44%</td>
+<td style="text-align:right">1.0830</td>
+<td style="text-align:right;color:#4ade80">+0.41%</td>
 <td style="text-align:right">50.0%</td>
 <td style="font-size:11px;color:#8892a8">恒生指数掉出前7</td>
 </tr>
 <tr>
 <td style="white-space:nowrap">2025-03-24</td><td><span class='badge'>恒生指数</span></td><td><span class='badge'>印度</span></td>
 <td style="font-size:12px"><span class='badge'>恒生指数</span>, <span class='badge'>黄金</span></td>
-<td style="text-align:right">1.3083</td>
+<td style="text-align:right">1.0786</td>
 <td style="text-align:right;color:#4ade80">+7.44%</td>
 <td style="text-align:right">50.0%</td>
 <td style="font-size:11px;color:#8892a8">印度掉出前7</td>
@@ -499,39 +603,39 @@ tr.latest td{background:rgba(56,189,248,0.08);border-color:#38bdf8;font-weight:5
 <tr>
 <td style="white-space:nowrap">2025-02-28</td><td><span class='badge'>印度</span></td><td><span class='badge'>银行</span></td>
 <td style="font-size:12px"><span class='badge'>印度</span>, <span class='badge'>黄金</span></td>
-<td style="text-align:right">1.2176</td>
-<td style="text-align:right;color:#f87171">-1.94%</td>
+<td style="text-align:right">1.0039</td>
+<td style="text-align:right;color:#f87171">-0.96%</td>
 <td style="text-align:right">50.0%</td>
 <td style="font-size:11px;color:#8892a8">银行掉出前7</td>
 </tr>
 <tr>
-<td style="white-space:nowrap">2025-02-18</td><td><span class='badge'>黄金</span></td><td><span class='badge'>德国</span></td>
+<td style="white-space:nowrap">2025-02-17</td><td><span class='badge'>黄金</span></td><td><span class='badge'>标普消费</span></td>
 <td style="font-size:12px"><span class='badge'>银行</span>, <span class='badge'>黄金</span></td>
-<td style="text-align:right">1.2418</td>
-<td style="text-align:right;color:#4ade80">+5.59%</td>
+<td style="text-align:right">1.0137</td>
+<td style="text-align:right;color:#4ade80">+0.87%</td>
 <td style="text-align:right">50.0%</td>
-<td style="font-size:11px;color:#8892a8">德国掉出前7</td>
+<td style="font-size:11px;color:#8892a8">标普消费掉出前7</td>
 </tr>
 <tr>
-<td style="white-space:nowrap">2025-02-10</td><td><span class='badge'>德国</span></td><td><span class='badge'>纳指</span></td>
-<td style="font-size:12px"><span class='badge'>银行</span>, <span class='badge'>德国</span></td>
-<td style="text-align:right">1.1760</td>
-<td style="text-align:right;color:#f87171">-0.50%</td>
-<td style="text-align:right">50.0%</td>
-<td style="font-size:11px;color:#8892a8">纳指掉出前7</td>
-</tr>
-<tr>
-<td style="white-space:nowrap">2025-02-07</td><td><span class='badge'>银行</span></td><td><span class='badge'>日经</span></td>
-<td style="font-size:12px"><span class='badge'>银行</span>, <span class='badge'>纳指</span></td>
-<td style="text-align:right">1.1819</td>
-<td style="text-align:right;color:#4ade80">+0.88%</td>
+<td style="white-space:nowrap">2025-02-12</td><td><span class='badge'>标普消费</span></td><td><span class='badge'>日经</span></td>
+<td style="font-size:12px"><span class='badge'>银行</span>, <span class='badge'>标普消费</span></td>
+<td style="text-align:right">1.0050</td>
+<td style="text-align:right;color:#4ade80">+0.51%</td>
 <td style="text-align:right">50.0%</td>
 <td style="font-size:11px;color:#8892a8">日经掉出前7</td>
 </tr>
 <tr>
+<td style="white-space:nowrap">2025-02-10</td><td><span class='badge'>银行</span></td><td><span class='badge'>纳指</span></td>
+<td style="font-size:12px"><span class='badge'>银行</span>, <span class='badge'>日经</span></td>
+<td style="text-align:right">0.9999</td>
+<td style="text-align:right;color:#4ade80">+0.25%</td>
+<td style="text-align:right">50.0%</td>
+<td style="font-size:11px;color:#8892a8">纳指掉出前7</td>
+</tr>
+<tr>
 <td style="white-space:nowrap">2025-01-27</td><td><span class='badge'>日经</span></td><td><span class='badge'>标普500</span></td>
 <td style="font-size:12px"><span class='badge'>纳指</span>, <span class='badge'>日经</span></td>
-<td style="text-align:right">1.1716</td>
+<td style="text-align:right">0.9974</td>
 <td style="text-align:right;color:#f87171">-0.83%</td>
 <td style="text-align:right">50.0%</td>
 <td style="font-size:11px;color:#8892a8">标普500掉出前7</td>
@@ -539,117 +643,165 @@ tr.latest td{background:rgba(56,189,248,0.08);border-color:#38bdf8;font-weight:5
 <tr>
 <td style="white-space:nowrap">2025-01-07</td><td><span class='badge'>纳指</span></td><td><span class='badge'>东南亚科技</span></td>
 <td style="font-size:12px"><span class='badge'>标普500</span>, <span class='badge'>纳指</span></td>
-<td style="text-align:right">1.1814</td>
-<td style="text-align:right;color:#f87171">-0.13%</td>
+<td style="text-align:right">1.0057</td>
+<td style="text-align:right;color:#f87171">-0.08%</td>
 <td style="text-align:right">50.0%</td>
 <td style="font-size:11px;color:#8892a8">东南亚科技掉出前7</td>
 </tr>
 <tr>
-<td style="white-space:nowrap">2024-12-27</td><td><span class='badge'>标普500</span></td><td><span class='badge'>标普消费</span></td>
+<td style="white-space:nowrap">2024-12-02</td><td><span class='badge'>东南亚科技</span></td><td><span class='badge'>计算机</span></td>
 <td style="font-size:12px"><span class='badge'>东南亚科技</span>, <span class='badge'>标普500</span></td>
-<td style="text-align:right">1.1830</td>
-<td style="text-align:right;color:#4ade80">+5.13%</td>
-<td style="text-align:right">50.0%</td>
-<td style="font-size:11px;color:#8892a8">标普消费掉出前7</td>
-</tr>
-<tr>
-<td style="white-space:nowrap">2024-12-09</td><td><span class='badge'>标普消费</span></td><td><span class='badge'>计算机</span></td>
-<td style="font-size:12px"><span class='badge'>东南亚科技</span>, <span class='badge'>标普消费</span></td>
-<td style="text-align:right">1.1252</td>
-<td style="text-align:right;color:#4ade80">+1.00%</td>
+<td style="text-align:right">1.0065</td>
+<td style="text-align:right;color:#4ade80">+1.95%</td>
 <td style="text-align:right">50.0%</td>
 <td style="font-size:11px;color:#8892a8">计算机掉出前7</td>
 </tr>
 <tr>
-<td style="white-space:nowrap">2024-11-27</td><td><span class='badge'>东南亚科技</span></td><td><span class='badge'>钢铁</span></td>
-<td style="font-size:12px"><span class='badge'>计算机</span>, <span class='badge'>东南亚科技</span></td>
-<td style="text-align:right">1.1141</td>
-<td style="text-align:right;color:#4ade80">+0.42%</td>
+<td style="white-space:nowrap">2024-11-28</td><td><span class='badge'>标普500</span></td><td><span class='badge'>机器人</span></td>
+<td style="font-size:12px"><span class='badge'>计算机</span>, <span class='badge'>标普500</span></td>
+<td style="text-align:right">0.9873</td>
+<td style="text-align:right;color:#f87171">-0.98%</td>
 <td style="text-align:right">50.0%</td>
-<td style="font-size:11px;color:#8892a8">钢铁掉出前7</td>
+<td style="font-size:11px;color:#8892a8">机器人掉出前7</td>
 </tr>
 <tr>
-<td style="white-space:nowrap">2024-11-25</td><td><span class='badge'>钢铁</span></td><td><span class='badge'>东南亚科技</span></td>
-<td style="font-size:12px"><span class='badge'>计算机</span>, <span class='badge'>钢铁</span></td>
-<td style="text-align:right">1.1095</td>
-<td style="text-align:right;color:#4ade80">+0.12%</td>
+<td style="white-space:nowrap">2024-11-25</td><td><span class='badge'>机器人</span></td><td><span class='badge'>东南亚科技</span></td>
+<td style="font-size:12px"><span class='badge'>计算机</span>, <span class='badge'>机器人</span></td>
+<td style="text-align:right">0.9970</td>
+<td style="text-align:right;color:#4ade80">+0.09%</td>
 <td style="text-align:right">50.0%</td>
 <td style="font-size:11px;color:#8892a8">东南亚科技掉出前7</td>
 </tr>
 <tr>
 <td style="white-space:nowrap">2024-11-19</td><td><span class='badge'>计算机</span></td><td><span class='badge'>黄金</span></td>
 <td style="font-size:12px"><span class='badge'>计算机</span>, <span class='badge'>东南亚科技</span></td>
-<td style="text-align:right">1.1082</td>
-<td style="text-align:right;color:#4ade80">+1.73%</td>
+<td style="text-align:right">0.9961</td>
+<td style="text-align:right;color:#4ade80">+2.17%</td>
 <td style="text-align:right">50.0%</td>
 <td style="font-size:11px;color:#8892a8">黄金掉出前7</td>
 </tr>
 <tr>
-<td style="white-space:nowrap">2024-11-11</td><td><span class='badge'>东南亚科技</span></td><td><span class='badge'>德国</span></td>
+<td style="white-space:nowrap">2024-11-05</td><td><span class='badge'>东南亚科技</span></td><td><span class='badge'>港股创新药</span></td>
 <td style="font-size:12px"><span class='badge'>东南亚科技</span>, <span class='badge'>黄金</span></td>
-<td style="text-align:right">1.0893</td>
-<td style="text-align:right;color:#f87171">-0.98%</td>
+<td style="text-align:right">0.9750</td>
+<td style="text-align:right;color:#f87171">-2.01%</td>
 <td style="text-align:right">50.0%</td>
-<td style="font-size:11px;color:#8892a8">德国掉出前7</td>
+<td style="font-size:11px;color:#8892a8">港股创新药掉出前7</td>
 </tr>
 <tr>
-<td style="white-space:nowrap">2024-11-04</td><td><span class='badge'>德国</span></td><td><span class='badge'>恒生指数</span></td>
-<td style="font-size:12px"><span class='badge'>德国</span>, <span class='badge'>黄金</span></td>
-<td style="text-align:right">1.1001</td>
-<td style="text-align:right;color:#f87171">-0.77%</td>
-<td style="text-align:right">50.0%</td>
-<td style="font-size:11px;color:#8892a8">恒生指数掉出前7</td>
-</tr>
-<tr>
-<td style="white-space:nowrap">2024-10-30</td><td><span class='badge'>恒生指数</span></td><td><span class='badge'>中概互联网</span></td>
-<td style="font-size:12px"><span class='badge'>恒生指数</span>, <span class='badge'>黄金</span></td>
-<td style="text-align:right">1.1087</td>
-<td style="text-align:right;color:#4ade80">+1.15%</td>
-<td style="text-align:right">50.0%</td>
-<td style="font-size:11px;color:#8892a8">中概互联网掉出前7</td>
-</tr>
-<tr>
-<td style="white-space:nowrap">2024-10-25</td><td><span class='badge'>中概互联网</span></td><td><span class='badge'>东南亚科技</span></td>
-<td style="font-size:12px"><span class='badge'>中概互联网</span>, <span class='badge'>黄金</span></td>
-<td style="text-align:right">1.0961</td>
-<td style="text-align:right;color:#4ade80">+2.89%</td>
+<td style="white-space:nowrap">2024-10-25</td><td><span class='badge'>港股创新药</span></td><td><span class='badge'>东南亚科技</span></td>
+<td style="font-size:12px"><span class='badge'>港股创新药</span>, <span class='badge'>黄金</span></td>
+<td style="text-align:right">0.9950</td>
+<td style="text-align:right;color:#4ade80">+2.91%</td>
 <td style="text-align:right">50.0%</td>
 <td style="font-size:11px;color:#8892a8">东南亚科技掉出前7</td>
 </tr>
 <tr>
 <td style="white-space:nowrap">2024-10-15</td><td><span class='badge'>东南亚科技</span></td><td><span class='badge'>电力</span></td>
 <td style="font-size:12px"><span class='badge'>东南亚科技</span>, <span class='badge'>黄金</span></td>
-<td style="text-align:right">1.0652</td>
-<td style="text-align:right;color:#f87171">-2.67%</td>
+<td style="text-align:right">0.9669</td>
+<td style="text-align:right;color:#f87171">-2.68%</td>
 <td style="text-align:right">50.0%</td>
 <td style="font-size:11px;color:#8892a8">电力掉出前7</td>
 </tr>
 <tr>
 <td style="white-space:nowrap">2024-10-08</td><td><span class='badge'>电力</span></td><td><span class='badge'>钢铁</span></td>
 <td style="font-size:12px"><span class='badge'>电力</span>, <span class='badge'>黄金</span></td>
-<td style="text-align:right">1.0945</td>
-<td style="text-align:right;color:#4ade80">+5.47%</td>
+<td style="text-align:right">0.9935</td>
+<td style="text-align:right;color:#4ade80">+12.46%</td>
 <td style="text-align:right">50.0%</td>
 <td style="font-size:11px;color:#8892a8">钢铁掉出前7</td>
 </tr>
 <tr>
-<td style="white-space:nowrap">2024-09-27</td><td><span class='badge'>黄金</span></td><td><span class='badge'>豆粕</span></td>
+<td style="white-space:nowrap">2024-09-25</td><td><span class='badge'>黄金</span></td><td><span class='badge'>石油</span></td>
 <td style="font-size:12px"><span class='badge'>钢铁</span>, <span class='badge'>黄金</span></td>
-<td style="text-align:right">1.0377</td>
-<td style="text-align:right;color:#4ade80">+9.15%</td>
+<td style="text-align:right">0.8834</td>
+<td style="text-align:right;color:#4ade80">+1.70%</td>
+<td style="text-align:right">50.0%</td>
+<td style="font-size:11px;color:#8892a8">石油掉出前7</td>
+</tr>
+<tr>
+<td style="white-space:nowrap">2024-08-27</td><td><span class='badge'>石油</span></td><td><span class='badge'>家电</span></td>
+<td style="font-size:12px"><span class='badge'>钢铁</span>, <span class='badge'>石油</span></td>
+<td style="text-align:right">0.8687</td>
+<td style="text-align:right;color:#f87171">-1.36%</td>
+<td style="text-align:right">50.0%</td>
+<td style="font-size:11px;color:#8892a8">家电掉出前7</td>
+</tr>
+<tr>
+<td style="white-space:nowrap">2024-08-26</td><td><span class='badge'>家电</span></td><td><span class='badge'>基建</span></td>
+<td style="font-size:12px"><span class='badge'>家电</span>, <span class='badge'>钢铁</span></td>
+<td style="text-align:right">0.8807</td>
+<td style="text-align:right;color:#4ade80">+0.37%</td>
+<td style="text-align:right">50.0%</td>
+<td style="font-size:11px;color:#8892a8">基建掉出前7</td>
+</tr>
+<tr>
+<td style="white-space:nowrap">2024-08-22</td><td><span class='badge'>钢铁</span></td><td><span class='badge'>豆粕</span></td>
+<td style="font-size:12px"><span class='badge'>钢铁</span>, <span class='badge'>基建</span></td>
+<td style="text-align:right">0.8775</td>
+<td style="text-align:right;color:#f87171">-2.70%</td>
 <td style="text-align:right">50.0%</td>
 <td style="font-size:11px;color:#8892a8">豆粕掉出前7</td>
 </tr>
 <tr>
-<td style="white-space:nowrap">2024-09-11</td><td><span class='badge'>钢铁</span>, <span class='badge'>豆粕</span></td><td><span class='badge'>自由现金流</span>, <span class='badge'>券商</span></td>
-<td style="font-size:12px"><span class='badge'>钢铁</span>, <span class='badge'>豆粕</span></td>
-<td style="text-align:right">0.9507</td>
-<td style="text-align:right;color:#f87171">-4.91%</td>
+<td style="white-space:nowrap">2024-08-07</td><td><span class='badge'>豆粕</span>, <span class='badge'>基建</span></td><td><span class='badge'>标普500</span>, <span class='badge'>东南亚科技</span></td>
+<td style="font-size:12px"><span class='badge'>基建</span>, <span class='badge'>豆粕</span></td>
+<td style="text-align:right">0.9018</td>
+<td style="text-align:right;color:#f87171">-5.23%</td>
+<td style="text-align:right">100.0%</td>
+<td style="font-size:11px;color:#8892a8">标普500掉出前7; 东南亚科技掉出前7</td>
+</tr>
+<tr>
+<td style="white-space:nowrap">2024-07-24</td><td><span class='badge'>标普500</span></td><td><span class='badge'>电力</span></td>
+<td style="font-size:12px"><span class='badge'>东南亚科技</span>, <span class='badge'>标普500</span></td>
+<td style="text-align:right">0.9516</td>
+<td style="text-align:right;color:#4ade80">+3.20%</td>
+<td style="text-align:right">50.0%</td>
+<td style="font-size:11px;color:#8892a8">电力掉出前7</td>
+</tr>
+<tr>
+<td style="white-space:nowrap">2024-06-25</td><td><span class='badge'>东南亚科技</span></td><td><span class='badge'>银行</span></td>
+<td style="font-size:12px"><span class='badge'>电力</span>, <span class='badge'>东南亚科技</span></td>
+<td style="text-align:right">0.9220</td>
+<td style="text-align:right;color:#f87171">-0.10%</td>
+<td style="text-align:right">50.0%</td>
+<td style="font-size:11px;color:#8892a8">银行掉出前7</td>
+</tr>
+<tr>
+<td style="white-space:nowrap">2024-06-20</td><td><span class='badge'>电力</span></td><td><span class='badge'>有色</span></td>
+<td style="font-size:12px"><span class='badge'>银行</span>, <span class='badge'>电力</span></td>
+<td style="text-align:right">0.9229</td>
+<td style="text-align:right;color:#f87171">-1.90%</td>
+<td style="text-align:right">50.0%</td>
+<td style="font-size:11px;color:#8892a8">有色掉出前7</td>
+</tr>
+<tr>
+<td style="white-space:nowrap">2024-06-03</td><td><span class='badge'>银行</span></td><td><span class='badge'>家电</span></td>
+<td style="font-size:12px"><span class='badge'>银行</span>, <span class='badge'>有色</span></td>
+<td style="text-align:right">0.9408</td>
+<td style="text-align:right;color:#f87171">-2.29%</td>
+<td style="text-align:right">50.0%</td>
+<td style="font-size:11px;color:#8892a8">家电掉出前7</td>
+</tr>
+<tr>
+<td style="white-space:nowrap">2024-05-17</td><td><span class='badge'>家电</span></td><td><span class='badge'>黄金</span></td>
+<td style="font-size:12px"><span class='badge'>家电</span>, <span class='badge'>有色</span></td>
+<td style="text-align:right">0.9628</td>
+<td style="text-align:right;color:#4ade80">+4.37%</td>
+<td style="text-align:right">50.0%</td>
+<td style="font-size:11px;color:#8892a8">黄金掉出前7</td>
+</tr>
+<tr>
+<td style="white-space:nowrap">2024-05-08</td><td><span class='badge'>黄金</span>, <span class='badge'>有色</span></td><td><span class='badge'>自由现金流</span>, <span class='badge'>券商</span></td>
+<td style="font-size:12px"><span class='badge'>黄金</span>, <span class='badge'>有色</span></td>
+<td style="text-align:right">0.9225</td>
+<td style="text-align:right;color:#f87171">-7.74%</td>
 <td style="text-align:right">100.0%</td>
 <td style="font-size:11px;color:#8892a8">自由现金流掉出前7; 券商掉出前7</td>
 </tr>
 <tr>
-<td style="white-space:nowrap">2023-12-29</td><td><span class='badge'>自由现金流</span>, <span class='badge'>券商</span></td><td><span style="color:#64748b">—</span></td>
+<td style="white-space:nowrap">2023-08-18</td><td><span class='badge'>自由现金流</span>, <span class='badge'>券商</span></td><td><span style="color:#64748b">—</span></td>
 <td style="font-size:12px"><span class='badge'>自由现金流</span>, <span class='badge'>券商</span></td>
 <td style="text-align:right">0.9999</td>
 <td style="text-align:right;color:#8892a8"></td>
@@ -663,7 +815,7 @@ tr.latest td{background:rgba(56,189,248,0.08);border-color:#38bdf8;font-weight:5
   </div>
 
   <div id="section-scores" class="section">
-    <div style="margin-bottom:12px;color:#94a3b8;font-size:0.85rem;">评分日期: 2026-08-25 | 按综合得分降序 | 共48只ETF</div>
+    <div style="margin-bottom:12px;color:#94a3b8;font-size:0.85rem;">评分日期: 2026-12-08 | 按综合得分降序 | 共48只ETF</div>
     <div class="table-container" style="max-height:70vh;overflow-y:auto;">
       <table>
         <thead><tr>
@@ -674,628 +826,628 @@ tr.latest td{background:rgba(56,189,248,0.08);border-color:#38bdf8;font-weight:5
         </tr></thead>
         <tbody>
 <tr>
-<td style="text-align:center">1</td><td>159847</td><td>医疗</td>
-<td><span class="badge badge-cat">A股医药</span></td>
-<td style="text-align:right">0.416</td>
-<td style="text-align:right">0.40</td>
-<td style="text-align:right" class="up">+4.63%</td>
-<td style="text-align:right">0.346</td>
-<td style="text-align:right">0.396</td>
-<td style="text-align:right">0.002</td>
-<td style="text-align:right">0.068</td>
-<td style="text-align:right;font-weight:600">1.169</td>
-<td><div class="score-bar"><div class="score-bar-fill" style="width:69%;background:#22c55e"></div></div></td>
+<td style="text-align:center">1</td><td>516310</td><td>银行</td>
+<td><span class="badge badge-cat">A股周期</span></td>
+<td style="text-align:right">1.493</td>
+<td style="text-align:right">1.52</td>
+<td style="text-align:right" class="down">-1.83%</td>
+<td style="text-align:right">0.338</td>
+<td style="text-align:right">0.958</td>
+<td style="text-align:right">0.004</td>
+<td style="text-align:right">0.254</td>
+<td style="text-align:right;font-weight:600">1.398</td>
+<td><div class="score-bar"><div class="score-bar-fill" style="width:73%;background:#22c55e"></div></div></td>
 </tr>
 <tr>
-<td style="text-align:center">2</td><td>159561</td><td>德国</td>
-<td><span class="badge badge-cat">跨境</span></td>
-<td style="text-align:right">1.377</td>
-<td style="text-align:right">1.33</td>
-<td style="text-align:right" class="up">+3.32%</td>
-<td style="text-align:right">0.212</td>
-<td style="text-align:right">0.896</td>
-<td style="text-align:right">0.002</td>
-<td style="text-align:right">-0.027</td>
-<td style="text-align:right;font-weight:600">0.906</td>
+<td style="text-align:center">2</td><td>516970</td><td>基建</td>
+<td><span class="badge badge-cat">A股周期</span></td>
+<td style="text-align:right">0.972</td>
+<td style="text-align:right">0.95</td>
+<td style="text-align:right" class="up">+1.92%</td>
+<td style="text-align:right">0.363</td>
+<td style="text-align:right">0.938</td>
+<td style="text-align:right">0.000</td>
+<td style="text-align:right">-0.155</td>
+<td style="text-align:right;font-weight:600">0.928</td>
 <td><div class="score-bar"><div class="score-bar-fill" style="width:65%;background:#22c55e"></div></div></td>
 </tr>
 <tr>
-<td style="text-align:center">3</td><td>513120</td><td>港股创新药</td>
-<td><span class="badge badge-cat">A股医药</span></td>
-<td style="text-align:right">1.327</td>
-<td style="text-align:right">1.22</td>
-<td style="text-align:right" class="up">+8.74%</td>
-<td style="text-align:right">0.332</td>
-<td style="text-align:right">0.125</td>
-<td style="text-align:right">0.004</td>
-<td style="text-align:right">-0.472</td>
-<td style="text-align:right;font-weight:600">0.827</td>
-<td><div class="score-bar"><div class="score-bar-fill" style="width:64%;background:#22c55e"></div></div></td>
+<td style="text-align:center">3</td><td>515210</td><td>钢铁</td>
+<td><span class="badge badge-cat">A股周期</span></td>
+<td style="text-align:right">1.010</td>
+<td style="text-align:right">1.00</td>
+<td style="text-align:right" class="up">+0.53%</td>
+<td style="text-align:right">0.367</td>
+<td style="text-align:right">0.896</td>
+<td style="text-align:right">-0.000</td>
+<td style="text-align:right">-0.068</td>
+<td style="text-align:right;font-weight:600">0.914</td>
+<td><div class="score-bar"><div class="score-bar-fill" style="width:65%;background:#22c55e"></div></div></td>
 </tr>
 <tr>
-<td style="text-align:center">4</td><td>513650</td><td>标普500</td>
+<td style="text-align:center">4</td><td>513730</td><td>东南亚科技</td>
 <td><span class="badge badge-cat">跨境</span></td>
-<td style="text-align:right">2.026</td>
-<td style="text-align:right">1.97</td>
-<td style="text-align:right" class="up">+3.00%</td>
-<td style="text-align:right">0.200</td>
-<td style="text-align:right">0.771</td>
-<td style="text-align:right">0.003</td>
-<td style="text-align:right">-0.050</td>
-<td style="text-align:right;font-weight:600">0.805</td>
-<td><div class="score-bar"><div class="score-bar-fill" style="width:63%;background:#22c55e"></div></div></td>
-</tr>
-<tr>
-<td style="text-align:center">5</td><td>513080</td><td>法国</td>
-<td><span class="badge badge-cat">跨境</span></td>
-<td style="text-align:right">1.797</td>
-<td style="text-align:right">1.78</td>
-<td style="text-align:right" class="up">+0.85%</td>
-<td style="text-align:right">0.155</td>
-<td style="text-align:right">0.854</td>
+<td style="text-align:right">0.977</td>
+<td style="text-align:right">0.94</td>
+<td style="text-align:right" class="up">+3.55%</td>
+<td style="text-align:right">0.350</td>
+<td style="text-align:right">0.875</td>
 <td style="text-align:right">0.001</td>
-<td style="text-align:right">0.246</td>
-<td style="text-align:right;font-weight:600">0.618</td>
+<td style="text-align:right">-0.104</td>
+<td style="text-align:right;font-weight:600">0.885</td>
+<td><div class="score-bar"><div class="score-bar-fill" style="width:65%;background:#22c55e"></div></div></td>
+</tr>
+<tr>
+<td style="text-align:center">5</td><td>159201</td><td>自由现金流</td>
+<td><span class="badge badge-cat">A股制造</span></td>
+<td style="text-align:right">1.136</td>
+<td style="text-align:right">1.13</td>
+<td style="text-align:right" class="up">+0.21%</td>
+<td style="text-align:right">0.274</td>
+<td style="text-align:right">0.979</td>
+<td style="text-align:right">0.001</td>
+<td style="text-align:right">-0.170</td>
+<td style="text-align:right;font-weight:600">0.673</td>
+<td><div class="score-bar"><div class="score-bar-fill" style="width:61%;background:#22c55e"></div></div></td>
+</tr>
+<tr>
+<td style="text-align:center">6</td><td>159842</td><td>券商</td>
+<td><span class="badge badge-cat">A股周期</span></td>
+<td style="text-align:right">0.926</td>
+<td style="text-align:right">0.92</td>
+<td style="text-align:right" class="up">+0.95%</td>
+<td style="text-align:right">0.307</td>
+<td style="text-align:right">0.625</td>
+<td style="text-align:right">0.001</td>
+<td style="text-align:right">0.104</td>
+<td style="text-align:right;font-weight:600">0.611</td>
 <td><div class="score-bar"><div class="score-bar-fill" style="width:60%;background:#22c55e"></div></div></td>
 </tr>
 <tr>
-<td style="text-align:center">6</td><td>516290</td><td>光伏</td>
+<td style="text-align:center">7</td><td>159980</td><td>有色</td>
 <td><span class="badge badge-cat">A股周期</span></td>
-<td style="text-align:right">0.520</td>
-<td style="text-align:right">0.48</td>
-<td style="text-align:right" class="up">+7.72%</td>
-<td style="text-align:right">0.250</td>
-<td style="text-align:right">0.312</td>
-<td style="text-align:right">0.000</td>
-<td style="text-align:right">0.219</td>
-<td style="text-align:right;font-weight:600">0.535</td>
-<td><div class="score-bar"><div class="score-bar-fill" style="width:59%;background:#22c55e"></div></div></td>
-</tr>
-<tr>
-<td style="text-align:center">7</td><td>159996</td><td>家电</td>
-<td><span class="badge badge-cat">A股消费</span></td>
-<td style="text-align:right">1.430</td>
-<td style="text-align:right">1.38</td>
-<td style="text-align:right" class="up">+3.50%</td>
-<td style="text-align:right">0.170</td>
-<td style="text-align:right">0.875</td>
-<td style="text-align:right">0.000</td>
-<td style="text-align:right">-0.087</td>
-<td style="text-align:right;font-weight:600">0.496</td>
+<td style="text-align:right">1.876</td>
+<td style="text-align:right">1.97</td>
+<td style="text-align:right" class="down">-4.61%</td>
+<td style="text-align:right">0.325</td>
+<td style="text-align:right">0.667</td>
+<td style="text-align:right">-0.002</td>
+<td style="text-align:right">0.031</td>
+<td style="text-align:right;font-weight:600">0.480</td>
 <td><div class="score-bar"><div class="score-bar-fill" style="width:58%;background:#22c55e"></div></div></td>
 </tr>
 <tr>
-<td style="text-align:center">8</td><td>513360</td><td>教育</td>
-<td><span class="badge badge-cat">教育</span></td>
-<td style="text-align:right">0.464</td>
-<td style="text-align:right">0.43</td>
-<td style="text-align:right" class="up">+6.96%</td>
-<td style="text-align:right">0.127</td>
-<td style="text-align:right">0.604</td>
-<td style="text-align:right">0.003</td>
-<td style="text-align:right">0.096</td>
-<td style="text-align:right;font-weight:600">0.449</td>
-<td><div class="score-bar"><div class="score-bar-fill" style="width:57%;background:#22c55e"></div></div></td>
-</tr>
-<tr>
-<td style="text-align:center">9</td><td>164824</td><td>印度</td>
-<td><span class="badge badge-cat">跨境</span></td>
-<td style="text-align:right">1.301</td>
-<td style="text-align:right">1.31</td>
-<td style="text-align:right" class="down">-0.55%</td>
-<td style="text-align:right">0.101</td>
-<td style="text-align:right">0.979</td>
-<td style="text-align:right">0.000</td>
-<td style="text-align:right">0.149</td>
-<td style="text-align:right;font-weight:600">0.414</td>
-<td><div class="score-bar"><div class="score-bar-fill" style="width:57%;background:#22c55e"></div></div></td>
-</tr>
-<tr>
-<td style="text-align:center">10</td><td>159770</td><td>机器人</td>
-<td><span class="badge badge-cat">A股制造</span></td>
-<td style="text-align:right">0.984</td>
-<td style="text-align:right">1.01</td>
-<td style="text-align:right" class="down">-2.38%</td>
-<td style="text-align:right">0.235</td>
-<td style="text-align:right">0.104</td>
-<td style="text-align:right">-0.001</td>
-<td style="text-align:right">0.525</td>
-<td style="text-align:right;font-weight:600">0.323</td>
-<td><div class="score-bar"><div class="score-bar-fill" style="width:55%;background:#22c55e"></div></div></td>
-</tr>
-<tr>
-<td style="text-align:center">11</td><td>159840</td><td>锂电池</td>
-<td><span class="badge badge-cat">A股新能源</span></td>
-<td style="text-align:right">0.759</td>
-<td style="text-align:right">0.73</td>
-<td style="text-align:right" class="up">+4.49%</td>
-<td style="text-align:right">0.206</td>
-<td style="text-align:right">0.229</td>
-<td style="text-align:right">-0.000</td>
-<td style="text-align:right">0.390</td>
-<td style="text-align:right;font-weight:600">0.316</td>
-<td><div class="score-bar"><div class="score-bar-fill" style="width:55%;background:#22c55e"></div></div></td>
-</tr>
-<tr>
-<td style="text-align:center">12</td><td>513600</td><td>恒生指数</td>
+<td style="text-align:center">8</td><td>513090</td><td>香港证券</td>
 <td><span class="badge badge-cat">港股</span></td>
-<td style="text-align:right">1.483</td>
-<td style="text-align:right">1.42</td>
-<td style="text-align:right" class="up">+4.74%</td>
-<td style="text-align:right">0.149</td>
-<td style="text-align:right">0.750</td>
+<td style="text-align:right">1.508</td>
+<td style="text-align:right">1.48</td>
+<td style="text-align:right" class="up">+2.05%</td>
+<td style="text-align:right">0.356</td>
+<td style="text-align:right">0.521</td>
+<td style="text-align:right">-0.001</td>
+<td style="text-align:right">-0.132</td>
+<td style="text-align:right;font-weight:600">0.470</td>
+<td><div class="score-bar"><div class="score-bar-fill" style="width:58%;background:#22c55e"></div></div></td>
+</tr>
+<tr>
+<td style="text-align:center">9</td><td>561360</td><td>石油</td>
+<td><span class="badge badge-cat">A股周期</span></td>
+<td style="text-align:right">1.310</td>
+<td style="text-align:right">1.32</td>
+<td style="text-align:right" class="down">-0.57%</td>
+<td style="text-align:right">0.347</td>
+<td style="text-align:right">0.479</td>
 <td style="text-align:right">0.000</td>
-<td style="text-align:right">-0.171</td>
+<td style="text-align:right">-0.174</td>
+<td style="text-align:right;font-weight:600">0.451</td>
+<td><div class="score-bar"><div class="score-bar-fill" style="width:58%;background:#22c55e"></div></div></td>
+</tr>
+<tr>
+<td style="text-align:center">10</td><td>513520</td><td>日经</td>
+<td><span class="badge badge-cat">跨境</span></td>
+<td style="text-align:right">1.998</td>
+<td style="text-align:right">2.05</td>
+<td style="text-align:right" class="down">-2.36%</td>
+<td style="text-align:right">0.307</td>
+<td style="text-align:right">0.333</td>
+<td style="text-align:right">0.002</td>
+<td style="text-align:right">-0.023</td>
+<td style="text-align:right;font-weight:600">0.413</td>
+<td><div class="score-bar"><div class="score-bar-fill" style="width:57%;background:#22c55e"></div></div></td>
+</tr>
+<tr>
+<td style="text-align:center">11</td><td>159129</td><td>化工</td>
+<td><span class="badge badge-cat">A股周期</span></td>
+<td style="text-align:right">0.842</td>
+<td style="text-align:right">0.82</td>
+<td style="text-align:right" class="up">+2.37%</td>
+<td style="text-align:right">0.346</td>
+<td style="text-align:right">0.396</td>
+<td style="text-align:right">-0.001</td>
+<td style="text-align:right">0.075</td>
+<td style="text-align:right;font-weight:600">0.404</td>
+<td><div class="score-bar"><div class="score-bar-fill" style="width:57%;background:#22c55e"></div></div></td>
+</tr>
+<tr>
+<td style="text-align:center">12</td><td>515220</td><td>煤炭</td>
+<td><span class="badge badge-cat">A股周期</span></td>
+<td style="text-align:right">1.170</td>
+<td style="text-align:right">1.16</td>
+<td style="text-align:right" class="up">+0.58%</td>
+<td style="text-align:right">0.349</td>
+<td style="text-align:right">0.500</td>
+<td style="text-align:right">0.000</td>
+<td style="text-align:right">-0.308</td>
+<td style="text-align:right;font-weight:600">0.397</td>
+<td><div class="score-bar"><div class="score-bar-fill" style="width:57%;background:#22c55e"></div></div></td>
+</tr>
+<tr>
+<td style="text-align:center">13</td><td>513650</td><td>标普500</td>
+<td><span class="badge badge-cat">跨境</span></td>
+<td style="text-align:right">1.901</td>
+<td style="text-align:right">1.93</td>
+<td style="text-align:right" class="down">-1.47%</td>
+<td style="text-align:right">0.255</td>
+<td style="text-align:right">0.646</td>
+<td style="text-align:right">0.001</td>
+<td style="text-align:right">-0.053</td>
+<td style="text-align:right;font-weight:600">0.375</td>
+<td><div class="score-bar"><div class="score-bar-fill" style="width:56%;background:#22c55e"></div></div></td>
+</tr>
+<tr>
+<td style="text-align:center">14</td><td>513310</td><td>中韩半导体</td>
+<td><span class="badge badge-cat">跨境</span></td>
+<td style="text-align:right">3.704</td>
+<td style="text-align:right">3.22</td>
+<td style="text-align:right" class="up">+15.09%</td>
+<td style="text-align:right">0.280</td>
+<td style="text-align:right">0.062</td>
+<td style="text-align:right">0.006</td>
+<td style="text-align:right">-0.123</td>
+<td style="text-align:right;font-weight:600">0.315</td>
+<td><div class="score-bar"><div class="score-bar-fill" style="width:55%;background:#22c55e"></div></div></td>
+</tr>
+<tr>
+<td style="text-align:center">15</td><td>518850</td><td>黄金</td>
+<td><span class="badge badge-cat">商品</span></td>
+<td style="text-align:right">7.810</td>
+<td style="text-align:right">7.64</td>
+<td style="text-align:right" class="up">+2.29%</td>
+<td style="text-align:right">0.347</td>
+<td style="text-align:right">0.583</td>
+<td style="text-align:right">-0.001</td>
+<td style="text-align:right">-0.410</td>
+<td style="text-align:right;font-weight:600">0.282</td>
+<td><div class="score-bar"><div class="score-bar-fill" style="width:55%;background:#22c55e"></div></div></td>
+</tr>
+<tr>
+<td style="text-align:center">16</td><td>560710</td><td>船舶</td>
+<td><span class="badge badge-cat">A股制造</span></td>
+<td style="text-align:right">0.844</td>
+<td style="text-align:right">0.85</td>
+<td style="text-align:right" class="down">-0.29%</td>
+<td style="text-align:right">0.353</td>
+<td style="text-align:right">0.375</td>
+<td style="text-align:right">-0.000</td>
+<td style="text-align:right">-0.283</td>
 <td style="text-align:right;font-weight:600">0.261</td>
 <td><div class="score-bar"><div class="score-bar-fill" style="width:54%;background:#22c55e"></div></div></td>
 </tr>
 <tr>
-<td style="text-align:center">13</td><td>515210</td><td>钢铁</td>
-<td><span class="badge badge-cat">A股周期</span></td>
-<td style="text-align:right">1.385</td>
-<td style="text-align:right">1.30</td>
-<td style="text-align:right" class="up">+6.81%</td>
-<td style="text-align:right">0.120</td>
-<td style="text-align:right">0.833</td>
-<td style="text-align:right">-0.000</td>
-<td style="text-align:right">0.030</td>
-<td style="text-align:right;font-weight:600">0.259</td>
-<td><div class="score-bar"><div class="score-bar-fill" style="width:54%;background:#22c55e"></div></div></td>
-</tr>
-<tr>
-<td style="text-align:center">14</td><td>560080</td><td>中药</td>
-<td><span class="badge badge-cat">A股医药</span></td>
-<td style="text-align:right">0.959</td>
-<td style="text-align:right">0.98</td>
-<td style="text-align:right" class="down">-2.41%</td>
-<td style="text-align:right">0.196</td>
-<td style="text-align:right">0.479</td>
-<td style="text-align:right">-0.003</td>
-<td style="text-align:right">0.527</td>
-<td style="text-align:right;font-weight:600">0.233</td>
-<td><div class="score-bar"><div class="score-bar-fill" style="width:54%;background:#22c55e"></div></div></td>
-</tr>
-<tr>
-<td style="text-align:center">15</td><td>159825</td><td>农业</td>
-<td><span class="badge badge-cat">A股周期</span></td>
-<td style="text-align:right">0.728</td>
-<td style="text-align:right">0.69</td>
-<td style="text-align:right" class="up">+6.20%</td>
-<td style="text-align:right">0.160</td>
-<td style="text-align:right">0.521</td>
-<td style="text-align:right">0.000</td>
-<td style="text-align:right">-0.019</td>
-<td style="text-align:right;font-weight:600">0.188</td>
-<td><div class="score-bar"><div class="score-bar-fill" style="width:53%;background:#22c55e"></div></div></td>
-</tr>
-<tr>
-<td style="text-align:center">16</td><td>515880</td><td>通信</td>
-<td><span class="badge badge-cat">A股科技</span></td>
-<td style="text-align:right">3.984</td>
-<td style="text-align:right">4.01</td>
-<td style="text-align:right" class="down">-0.73%</td>
-<td style="text-align:right">0.243</td>
-<td style="text-align:right">0.042</td>
-<td style="text-align:right">0.000</td>
-<td style="text-align:right">0.037</td>
-<td style="text-align:right;font-weight:600">0.172</td>
-<td><div class="score-bar"><div class="score-bar-fill" style="width:53%;background:#22c55e"></div></div></td>
-</tr>
-<tr>
-<td style="text-align:center">17</td><td>512690</td><td>酒</td>
-<td><span class="badge badge-cat">A股消费</span></td>
-<td style="text-align:right">1.552</td>
-<td style="text-align:right">1.51</td>
-<td style="text-align:right" class="up">+2.49%</td>
-<td style="text-align:right">0.067</td>
-<td style="text-align:right">0.938</td>
-<td style="text-align:right">-0.000</td>
-<td style="text-align:right">0.163</td>
-<td style="text-align:right;font-weight:600">0.167</td>
-<td><div class="score-bar"><div class="score-bar-fill" style="width:53%;background:#22c55e"></div></div></td>
-</tr>
-<tr>
-<td style="text-align:center">18</td><td>159227</td><td>航空航天</td>
-<td><span class="badge badge-cat">A股科技</span></td>
-<td style="text-align:right">0.979</td>
-<td style="text-align:right">0.93</td>
-<td style="text-align:right" class="up">+5.64%</td>
-<td style="text-align:right">0.220</td>
-<td style="text-align:right">0.188</td>
-<td style="text-align:right">-0.001</td>
-<td style="text-align:right">0.157</td>
-<td style="text-align:right;font-weight:600">0.148</td>
-<td><div class="score-bar"><div class="score-bar-fill" style="width:52%;background:#22c55e"></div></div></td>
-</tr>
-<tr>
-<td style="text-align:center">19</td><td>516970</td><td>基建</td>
-<td><span class="badge badge-cat">A股周期</span></td>
-<td style="text-align:right">1.105</td>
-<td style="text-align:right">1.07</td>
-<td style="text-align:right" class="up">+3.38%</td>
-<td style="text-align:right">0.119</td>
-<td style="text-align:right">0.688</td>
-<td style="text-align:right">-0.001</td>
-<td style="text-align:right">0.105</td>
-<td style="text-align:right;font-weight:600">0.146</td>
-<td><div class="score-bar"><div class="score-bar-fill" style="width:52%;background:#22c55e"></div></div></td>
-</tr>
-<tr>
-<td style="text-align:center">20</td><td>159980</td><td>有色</td>
-<td><span class="badge badge-cat">A股周期</span></td>
-<td style="text-align:right">2.151</td>
-<td style="text-align:right">2.09</td>
-<td style="text-align:right" class="up">+3.11%</td>
-<td style="text-align:right">0.053</td>
-<td style="text-align:right">0.958</td>
-<td style="text-align:right">0.000</td>
-<td style="text-align:right">-0.032</td>
-<td style="text-align:right;font-weight:600">0.093</td>
-<td><div class="score-bar"><div class="score-bar-fill" style="width:52%;background:#22c55e"></div></div></td>
-</tr>
-<tr>
-<td style="text-align:center">21</td><td>159699</td><td>恒生消费</td>
+<td style="text-align:center">17</td><td>513600</td><td>恒生指数</td>
 <td><span class="badge badge-cat">港股</span></td>
-<td style="text-align:right">0.904</td>
-<td style="text-align:right">0.88</td>
-<td style="text-align:right" class="up">+2.75%</td>
-<td style="text-align:right">0.086</td>
-<td style="text-align:right">0.792</td>
-<td style="text-align:right">-0.000</td>
-<td style="text-align:right">0.048</td>
-<td style="text-align:right;font-weight:600">0.089</td>
-<td><div class="score-bar"><div class="score-bar-fill" style="width:51%;background:#22c55e"></div></div></td>
-</tr>
-<tr>
-<td style="text-align:center">22</td><td>561560</td><td>电力</td>
-<td><span class="badge badge-cat">A股周期</span></td>
-<td style="text-align:right">1.255</td>
-<td style="text-align:right">1.21</td>
-<td style="text-align:right" class="up">+3.79%</td>
-<td style="text-align:right">0.132</td>
-<td style="text-align:right">0.625</td>
+<td style="text-align:right">2.446</td>
+<td style="text-align:right">2.43</td>
+<td style="text-align:right" class="up">+0.49%</td>
+<td style="text-align:right">0.282</td>
+<td style="text-align:right">0.729</td>
 <td style="text-align:right">-0.002</td>
-<td style="text-align:right">0.213</td>
-<td style="text-align:right;font-weight:600">0.041</td>
-<td><div class="score-bar"><div class="score-bar-fill" style="width:51%;background:#22c55e"></div></div></td>
+<td style="text-align:right">-0.128</td>
+<td style="text-align:right;font-weight:600">0.242</td>
+<td><div class="score-bar"><div class="score-bar-fill" style="width:54%;background:#22c55e"></div></div></td>
 </tr>
 <tr>
-<td style="text-align:center">23</td><td>159502</td><td>标普生物科技</td>
+<td style="text-align:center">18</td><td>515880</td><td>通信</td>
+<td><span class="badge badge-cat">A股科技</span></td>
+<td style="text-align:right">0.410</td>
+<td style="text-align:right">0.35</td>
+<td style="text-align:right" class="up">+16.28%</td>
+<td style="text-align:right">0.319</td>
+<td style="text-align:right">0.021</td>
+<td style="text-align:right">0.003</td>
+<td style="text-align:right">-0.013</td>
+<td style="text-align:right;font-weight:600">0.225</td>
+<td><div class="score-bar"><div class="score-bar-fill" style="width:54%;background:#22c55e"></div></div></td>
+</tr>
+<tr>
+<td style="text-align:center">19</td><td>159329</td><td>沙特</td>
 <td><span class="badge badge-cat">跨境</span></td>
-<td style="text-align:right">1.664</td>
-<td style="text-align:right">1.69</td>
-<td style="text-align:right" class="down">-1.53%</td>
-<td style="text-align:right">0.158</td>
-<td style="text-align:right">0.167</td>
-<td style="text-align:right">0.004</td>
-<td style="text-align:right">-0.475</td>
-<td style="text-align:right;font-weight:600">0.036</td>
+<td style="text-align:right">0.848</td>
+<td style="text-align:right">0.80</td>
+<td style="text-align:right" class="up">+5.99%</td>
+<td style="text-align:right">0.183</td>
+<td style="text-align:right">0.917</td>
+<td style="text-align:right">0.002</td>
+<td style="text-align:right">-0.348</td>
+<td style="text-align:right;font-weight:600">0.216</td>
+<td><div class="score-bar"><div class="score-bar-fill" style="width:54%;background:#22c55e"></div></div></td>
+</tr>
+<tr>
+<td style="text-align:center">20</td><td>513360</td><td>教育</td>
+<td><span class="badge badge-cat">教育</span></td>
+<td style="text-align:right">0.405</td>
+<td style="text-align:right">0.40</td>
+<td style="text-align:right" class="up">+2.26%</td>
+<td style="text-align:right">0.328</td>
+<td style="text-align:right">0.354</td>
+<td style="text-align:right">-0.000</td>
+<td style="text-align:right">-0.238</td>
+<td style="text-align:right;font-weight:600">0.200</td>
+<td><div class="score-bar"><div class="score-bar-fill" style="width:53%;background:#22c55e"></div></div></td>
+</tr>
+<tr>
+<td style="text-align:center">21</td><td>159840</td><td>锂电池</td>
+<td><span class="badge badge-cat">A股新能源</span></td>
+<td style="text-align:right">0.544</td>
+<td style="text-align:right">0.54</td>
+<td style="text-align:right" class="up">+1.30%</td>
+<td style="text-align:right">0.339</td>
+<td style="text-align:right">0.271</td>
+<td style="text-align:right">-0.003</td>
+<td style="text-align:right">0.116</td>
+<td style="text-align:right;font-weight:600">0.123</td>
+<td><div class="score-bar"><div class="score-bar-fill" style="width:52%;background:#22c55e"></div></div></td>
+</tr>
+<tr>
+<td style="text-align:center">22</td><td>159699</td><td>恒生消费</td>
+<td><span class="badge badge-cat">港股</span></td>
+<td style="text-align:right">0.893</td>
+<td style="text-align:right">0.85</td>
+<td style="text-align:right" class="up">+4.75%</td>
+<td style="text-align:right">0.171</td>
+<td style="text-align:right">0.833</td>
+<td style="text-align:right">0.002</td>
+<td style="text-align:right">-0.300</td>
+<td style="text-align:right;font-weight:600">0.102</td>
+<td><div class="score-bar"><div class="score-bar-fill" style="width:52%;background:#22c55e"></div></div></td>
+</tr>
+<tr>
+<td style="text-align:center">23</td><td>164824</td><td>印度</td>
+<td><span class="badge badge-cat">跨境</span></td>
+<td style="text-align:right">1.369</td>
+<td style="text-align:right">1.28</td>
+<td style="text-align:right" class="up">+6.72%</td>
+<td style="text-align:right">0.189</td>
+<td style="text-align:right">0.750</td>
+<td style="text-align:right">0.002</td>
+<td style="text-align:right">-0.434</td>
+<td style="text-align:right;font-weight:600">0.079</td>
 <td><div class="score-bar"><div class="score-bar-fill" style="width:51%;background:#22c55e"></div></div></td>
 </tr>
 <tr>
-<td style="text-align:center">24</td><td>516310</td><td>银行</td>
-<td><span class="badge badge-cat">A股周期</span></td>
-<td style="text-align:right">1.363</td>
-<td style="text-align:right">1.32</td>
-<td style="text-align:right" class="up">+3.47%</td>
-<td style="text-align:right">0.135</td>
+<td style="text-align:center">24</td><td>159529</td><td>标普消费</td>
+<td><span class="badge badge-cat">跨境</span></td>
+<td style="text-align:right">1.352</td>
+<td style="text-align:right">1.40</td>
+<td style="text-align:right" class="down">-3.12%</td>
+<td style="text-align:right">0.204</td>
+<td style="text-align:right">0.417</td>
+<td style="text-align:right">0.002</td>
+<td style="text-align:right">0.009</td>
+<td style="text-align:right;font-weight:600">0.056</td>
+<td><div class="score-bar"><div class="score-bar-fill" style="width:51%;background:#22c55e"></div></div></td>
+</tr>
+<tr>
+<td style="text-align:center">25</td><td>513080</td><td>法国</td>
+<td><span class="badge badge-cat">跨境</span></td>
+<td style="text-align:right">1.638</td>
+<td style="text-align:right">1.55</td>
+<td style="text-align:right" class="up">+5.88%</td>
+<td style="text-align:right">0.222</td>
 <td style="text-align:right">0.812</td>
 <td style="text-align:right">0.001</td>
-<td style="text-align:right">-0.742</td>
-<td style="text-align:right;font-weight:600">0.010</td>
+<td style="text-align:right">-0.569</td>
+<td style="text-align:right;font-weight:600">0.056</td>
+<td><div class="score-bar"><div class="score-bar-fill" style="width:51%;background:#22c55e"></div></div></td>
+</tr>
+<tr>
+<td style="text-align:center">26</td><td>159732</td><td>消费电子</td>
+<td><span class="badge badge-cat">A股消费</span></td>
+<td style="text-align:right">0.984</td>
+<td style="text-align:right">0.88</td>
+<td style="text-align:right" class="up">+11.95%</td>
+<td style="text-align:right">0.306</td>
+<td style="text-align:right">0.083</td>
+<td style="text-align:right">0.000</td>
+<td style="text-align:right">-0.034</td>
+<td style="text-align:right;font-weight:600">0.018</td>
 <td><div class="score-bar"><div class="score-bar-fill" style="width:50%;background:#22c55e"></div></div></td>
 </tr>
 <tr>
-<td style="text-align:center">25</td><td>159985</td><td>豆粕</td>
-<td><span class="badge badge-cat">商品</span></td>
-<td style="text-align:right">2.189</td>
-<td style="text-align:right">2.17</td>
-<td style="text-align:right" class="up">+1.03%</td>
-<td style="text-align:right">0.181</td>
-<td style="text-align:right">0.583</td>
-<td style="text-align:right">-0.002</td>
-<td style="text-align:right">-0.334</td>
-<td style="text-align:right;font-weight:600">-0.046</td>
+<td style="text-align:center">27</td><td>159561</td><td>德国</td>
+<td><span class="badge badge-cat">跨境</span></td>
+<td style="text-align:right">1.243</td>
+<td style="text-align:right">1.24</td>
+<td style="text-align:right" class="up">+0.04%</td>
+<td style="text-align:right">0.177</td>
+<td style="text-align:right">0.792</td>
+<td style="text-align:right">-0.001</td>
+<td style="text-align:right">-0.111</td>
+<td style="text-align:right;font-weight:600">-0.003</td>
+<td><div class="score-bar"><div class="score-bar-fill" style="width:50%;background:#fbbf24"></div></div></td>
+</tr>
+<tr>
+<td style="text-align:center">28</td><td>512720</td><td>计算机</td>
+<td><span class="badge badge-cat">A股科技</span></td>
+<td style="text-align:right">0.999</td>
+<td style="text-align:right">0.91</td>
+<td style="text-align:right" class="up">+9.64%</td>
+<td style="text-align:right">0.255</td>
+<td style="text-align:right">0.229</td>
+<td style="text-align:right">0.003</td>
+<td style="text-align:right">-0.317</td>
+<td style="text-align:right;font-weight:600">-0.020</td>
+<td><div class="score-bar"><div class="score-bar-fill" style="width:50%;background:#fbbf24"></div></div></td>
+</tr>
+<tr>
+<td style="text-align:center">29</td><td>516290</td><td>光伏</td>
+<td><span class="badge badge-cat">A股周期</span></td>
+<td style="text-align:right">0.404</td>
+<td style="text-align:right">0.39</td>
+<td style="text-align:right" class="up">+2.60%</td>
+<td style="text-align:right">0.322</td>
+<td style="text-align:right">0.292</td>
+<td style="text-align:right">-0.004</td>
+<td style="text-align:right">-0.005</td>
+<td style="text-align:right;font-weight:600">-0.035</td>
 <td><div class="score-bar"><div class="score-bar-fill" style="width:49%;background:#fbbf24"></div></div></td>
 </tr>
 <tr>
-<td style="text-align:center">26</td><td>516110</td><td>汽车</td>
-<td><span class="badge badge-cat">A股制造</span></td>
-<td style="text-align:right">1.113</td>
-<td style="text-align:right">1.06</td>
-<td style="text-align:right" class="up">+5.01%</td>
-<td style="text-align:right">0.104</td>
-<td style="text-align:right">0.562</td>
-<td style="text-align:right">-0.001</td>
-<td style="text-align:right">0.089</td>
-<td style="text-align:right;font-weight:600">-0.109</td>
-<td><div class="score-bar"><div class="score-bar-fill" style="width:48%;background:#fbbf24"></div></div></td>
+<td style="text-align:center">30</td><td>513100</td><td>纳指</td>
+<td><span class="badge badge-cat">跨境</span></td>
+<td style="text-align:right">2.116</td>
+<td style="text-align:right">2.22</td>
+<td style="text-align:right" class="down">-4.64%</td>
+<td style="text-align:right">0.180</td>
+<td style="text-align:right">0.438</td>
+<td style="text-align:right">0.001</td>
+<td style="text-align:right">0.040</td>
+<td style="text-align:right;font-weight:600">-0.060</td>
+<td><div class="score-bar"><div class="score-bar-fill" style="width:49%;background:#fbbf24"></div></div></td>
 </tr>
 <tr>
-<td style="text-align:center">27</td><td>518850</td><td>黄金</td>
+<td style="text-align:center">31</td><td>159985</td><td>豆粕</td>
 <td><span class="badge badge-cat">商品</span></td>
-<td style="text-align:right">2.400</td>
-<td style="text-align:right">2.15</td>
-<td style="text-align:right" class="up">+11.87%</td>
-<td style="text-align:right">0.008</td>
-<td style="text-align:right">0.667</td>
-<td style="text-align:right">0.003</td>
-<td style="text-align:right">-0.211</td>
-<td style="text-align:right;font-weight:600">-0.140</td>
+<td style="text-align:right">2.236</td>
+<td style="text-align:right">2.14</td>
+<td style="text-align:right" class="up">+4.48%</td>
+<td style="text-align:right">0.162</td>
+<td style="text-align:right">0.562</td>
+<td style="text-align:right">0.004</td>
+<td style="text-align:right">-0.450</td>
+<td style="text-align:right;font-weight:600">-0.063</td>
+<td><div class="score-bar"><div class="score-bar-fill" style="width:49%;background:#fbbf24"></div></div></td>
+</tr>
+<tr>
+<td style="text-align:center">32</td><td>512690</td><td>酒</td>
+<td><span class="badge badge-cat">A股消费</span></td>
+<td style="text-align:right">0.470</td>
+<td style="text-align:right">0.43</td>
+<td style="text-align:right" class="up">+8.13%</td>
+<td style="text-align:right">0.214</td>
+<td style="text-align:right">0.542</td>
+<td style="text-align:right">0.005</td>
+<td style="text-align:right">-0.925</td>
+<td style="text-align:right;font-weight:600">-0.071</td>
+<td><div class="score-bar"><div class="score-bar-fill" style="width:49%;background:#fbbf24"></div></div></td>
+</tr>
+<tr>
+<td style="text-align:center">33</td><td>561560</td><td>电力</td>
+<td><span class="badge badge-cat">A股周期</span></td>
+<td style="text-align:right">1.253</td>
+<td style="text-align:right">1.25</td>
+<td style="text-align:right" class="up">+0.21%</td>
+<td style="text-align:right">0.086</td>
+<td style="text-align:right">1.000</td>
+<td style="text-align:right">-0.001</td>
+<td style="text-align:right">-0.028</td>
+<td style="text-align:right;font-weight:600">-0.092</td>
 <td><div class="score-bar"><div class="score-bar-fill" style="width:48%;background:#fbbf24"></div></div></td>
 </tr>
 <tr>
-<td style="text-align:center">28</td><td>159201</td><td>自由现金流</td>
-<td><span class="badge badge-cat">A股制造</span></td>
-<td style="text-align:right">1.184</td>
-<td style="text-align:right">1.10</td>
-<td style="text-align:right" class="up">+8.11%</td>
-<td style="text-align:right">0.041</td>
-<td style="text-align:right">0.729</td>
-<td style="text-align:right">0.000</td>
-<td style="text-align:right">-0.062</td>
-<td style="text-align:right;font-weight:600">-0.175</td>
-<td><div class="score-bar"><div class="score-bar-fill" style="width:47%;background:#fbbf24"></div></div></td>
-</tr>
-<tr>
-<td style="text-align:center">29</td><td>561360</td><td>石油</td>
+<td style="text-align:center">34</td><td>159825</td><td>农业</td>
 <td><span class="badge badge-cat">A股周期</span></td>
-<td style="text-align:right">1.472</td>
-<td style="text-align:right">1.34</td>
-<td style="text-align:right" class="up">+9.77%</td>
-<td style="text-align:right">0.047</td>
-<td style="text-align:right">0.500</td>
-<td style="text-align:right">0.002</td>
-<td style="text-align:right">-0.128</td>
-<td style="text-align:right;font-weight:600">-0.205</td>
-<td><div class="score-bar"><div class="score-bar-fill" style="width:47%;background:#fbbf24"></div></div></td>
-</tr>
-<tr>
-<td style="text-align:center">30</td><td>588790</td><td>科创AI</td>
-<td><span class="badge badge-cat">A股科技</span></td>
-<td style="text-align:right">1.556</td>
-<td style="text-align:right">1.69</td>
-<td style="text-align:right" class="down">-7.87%</td>
-<td style="text-align:right">0.177</td>
-<td style="text-align:right">0.083</td>
-<td style="text-align:right">-0.004</td>
-<td style="text-align:right">0.532</td>
-<td style="text-align:right;font-weight:600">-0.230</td>
-<td><div class="score-bar"><div class="score-bar-fill" style="width:46%;background:#fbbf24"></div></div></td>
-</tr>
-<tr>
-<td style="text-align:center">31</td><td>513730</td><td>东南亚科技</td>
-<td><span class="badge badge-cat">跨境</span></td>
-<td style="text-align:right">1.163</td>
-<td style="text-align:right">1.14</td>
-<td style="text-align:right" class="up">+2.00%</td>
-<td style="text-align:right">0.001</td>
+<td style="text-align:right">0.710</td>
+<td style="text-align:right">0.70</td>
+<td style="text-align:right" class="up">+1.51%</td>
+<td style="text-align:right">0.118</td>
 <td style="text-align:right">0.708</td>
-<td style="text-align:right">0.001</td>
-<td style="text-align:right">0.102</td>
-<td style="text-align:right;font-weight:600">-0.235</td>
-<td><div class="score-bar"><div class="score-bar-fill" style="width:46%;background:#fbbf24"></div></div></td>
-</tr>
-<tr>
-<td style="text-align:center">32</td><td>159529</td><td>标普消费</td>
-<td><span class="badge badge-cat">跨境</span></td>
-<td style="text-align:right">1.321</td>
-<td style="text-align:right">1.27</td>
-<td style="text-align:right" class="up">+3.67%</td>
-<td style="text-align:right">0.002</td>
-<td style="text-align:right">0.917</td>
-<td style="text-align:right">0.001</td>
-<td style="text-align:right">-0.444</td>
-<td style="text-align:right;font-weight:600">-0.251</td>
-<td><div class="score-bar"><div class="score-bar-fill" style="width:46%;background:#fbbf24"></div></div></td>
-</tr>
-<tr>
-<td style="text-align:center">33</td><td>159129</td><td>化工</td>
-<td><span class="badge badge-cat">A股周期</span></td>
-<td style="text-align:right">1.042</td>
-<td style="text-align:right">1.02</td>
-<td style="text-align:right" class="up">+1.86%</td>
-<td style="text-align:right">0.037</td>
-<td style="text-align:right">0.333</td>
-<td style="text-align:right">0.001</td>
-<td style="text-align:right">0.442</td>
-<td style="text-align:right;font-weight:600">-0.264</td>
-<td><div class="score-bar"><div class="score-bar-fill" style="width:46%;background:#fbbf24"></div></div></td>
-</tr>
-<tr>
-<td style="text-align:center">34</td><td>513090</td><td>香港证券</td>
-<td><span class="badge badge-cat">港股</span></td>
-<td style="text-align:right">1.826</td>
-<td style="text-align:right">1.84</td>
-<td style="text-align:right" class="down">-0.92%</td>
-<td style="text-align:right">0.096</td>
-<td style="text-align:right">0.458</td>
-<td style="text-align:right">-0.002</td>
-<td style="text-align:right">0.003</td>
-<td style="text-align:right;font-weight:600">-0.329</td>
+<td style="text-align:right">-0.001</td>
+<td style="text-align:right">-0.090</td>
+<td style="text-align:right;font-weight:600">-0.294</td>
 <td><div class="score-bar"><div class="score-bar-fill" style="width:45%;background:#fbbf24"></div></div></td>
 </tr>
 <tr>
-<td style="text-align:center">35</td><td>560710</td><td>船舶</td>
-<td><span class="badge badge-cat">A股制造</span></td>
-<td style="text-align:right">0.900</td>
-<td style="text-align:right">0.82</td>
-<td style="text-align:right" class="up">+9.96%</td>
-<td style="text-align:right">0.061</td>
-<td style="text-align:right">0.375</td>
-<td style="text-align:right">0.001</td>
-<td style="text-align:right">-0.004</td>
-<td style="text-align:right;font-weight:600">-0.331</td>
-<td><div class="score-bar"><div class="score-bar-fill" style="width:44%;background:#fbbf24"></div></div></td>
-</tr>
-<tr>
-<td style="text-align:center">36</td><td>159732</td><td>消费电子</td>
-<td><span class="badge badge-cat">A股消费</span></td>
-<td style="text-align:right">1.342</td>
-<td style="text-align:right">1.50</td>
-<td style="text-align:right" class="down">-10.36%</td>
-<td style="text-align:right">0.173</td>
-<td style="text-align:right">0.062</td>
-<td style="text-align:right">-0.003</td>
-<td style="text-align:right">0.267</td>
-<td style="text-align:right;font-weight:600">-0.343</td>
-<td><div class="score-bar"><div class="score-bar-fill" style="width:44%;background:#fbbf24"></div></div></td>
-</tr>
-<tr>
-<td style="text-align:center">37</td><td>159509</td><td>纳指科技</td>
+<td style="text-align:center">35</td><td>159100</td><td>巴西</td>
 <td><span class="badge badge-cat">跨境</span></td>
-<td style="text-align:right">2.776</td>
-<td style="text-align:right">2.69</td>
-<td style="text-align:right" class="up">+3.12%</td>
-<td style="text-align:right">0.021</td>
-<td style="text-align:right">0.354</td>
-<td style="text-align:right">0.002</td>
-<td style="text-align:right">0.089</td>
-<td style="text-align:right;font-weight:600">-0.370</td>
-<td><div class="score-bar"><div class="score-bar-fill" style="width:44%;background:#fbbf24"></div></div></td>
-</tr>
-<tr>
-<td style="text-align:center">38</td><td>513520</td><td>日经</td>
-<td><span class="badge badge-cat">跨境</span></td>
-<td style="text-align:right">2.273</td>
-<td style="text-align:right">2.34</td>
-<td style="text-align:right" class="down">-2.71%</td>
-<td style="text-align:right">0.068</td>
-<td style="text-align:right">0.146</td>
-<td style="text-align:right">0.001</td>
-<td style="text-align:right">0.168</td>
-<td style="text-align:right;font-weight:600">-0.398</td>
-<td><div class="score-bar"><div class="score-bar-fill" style="width:43%;background:#fbbf24"></div></div></td>
-</tr>
-<tr>
-<td style="text-align:center">39</td><td>513050</td><td>中概互联网</td>
-<td><span class="badge badge-cat">跨境</span></td>
-<td style="text-align:right">1.072</td>
-<td style="text-align:right">1.08</td>
-<td style="text-align:right" class="down">-0.30%</td>
-<td style="text-align:right">0.079</td>
-<td style="text-align:right">0.271</td>
-<td style="text-align:right">-0.002</td>
-<td style="text-align:right">0.312</td>
-<td style="text-align:right;font-weight:600">-0.401</td>
-<td><div class="score-bar"><div class="score-bar-fill" style="width:43%;background:#fbbf24"></div></div></td>
-</tr>
-<tr>
-<td style="text-align:center">40</td><td>513100</td><td>纳指</td>
-<td><span class="badge badge-cat">跨境</span></td>
-<td style="text-align:right">11.060</td>
-<td style="text-align:right">10.93</td>
-<td style="text-align:right" class="up">+1.20%</td>
-<td style="text-align:right">0.001</td>
-<td style="text-align:right">0.438</td>
-<td style="text-align:right">0.001</td>
-<td style="text-align:right">0.118</td>
-<td style="text-align:right;font-weight:600">-0.401</td>
-<td><div class="score-bar"><div class="score-bar-fill" style="width:43%;background:#fbbf24"></div></div></td>
-</tr>
-<tr>
-<td style="text-align:center">41</td><td>513310</td><td>中韩半导体</td>
-<td><span class="badge badge-cat">跨境</span></td>
-<td style="text-align:right">4.719</td>
-<td style="text-align:right">5.12</td>
-<td style="text-align:right" class="down">-7.81%</td>
-<td style="text-align:right">0.228</td>
-<td style="text-align:right">0.021</td>
-<td style="text-align:right">-0.005</td>
-<td style="text-align:right">0.144</td>
-<td style="text-align:right;font-weight:600">-0.416</td>
-<td><div class="score-bar"><div class="score-bar-fill" style="width:43%;background:#fbbf24"></div></div></td>
-</tr>
-<tr>
-<td style="text-align:center">42</td><td>159766</td><td>旅游</td>
-<td><span class="badge badge-cat">A股消费</span></td>
-<td style="text-align:right">0.562</td>
-<td style="text-align:right">0.53</td>
-<td style="text-align:right" class="up">+5.90%</td>
-<td style="text-align:right">0.040</td>
-<td style="text-align:right">0.542</td>
-<td style="text-align:right">-0.001</td>
-<td style="text-align:right">0.009</td>
-<td style="text-align:right;font-weight:600">-0.431</td>
-<td><div class="score-bar"><div class="score-bar-fill" style="width:43%;background:#fbbf24"></div></div></td>
-</tr>
-<tr>
-<td style="text-align:center">43</td><td>159329</td><td>沙特</td>
-<td><span class="badge badge-cat">跨境</span></td>
-<td style="text-align:right">0.928</td>
-<td style="text-align:right">0.88</td>
-<td style="text-align:right" class="up">+4.88%</td>
-<td style="text-align:right">0.025</td>
-<td style="text-align:right">1.000</td>
-<td style="text-align:right">0.001</td>
-<td style="text-align:right">-1.030</td>
-<td style="text-align:right;font-weight:600">-0.435</td>
-<td><div class="score-bar"><div class="score-bar-fill" style="width:43%;background:#fbbf24"></div></div></td>
-</tr>
-<tr>
-<td style="text-align:center">44</td><td>512980</td><td>传媒</td>
-<td><span class="badge badge-cat">A股消费</span></td>
-<td style="text-align:right">0.807</td>
-<td style="text-align:right">0.77</td>
-<td style="text-align:right" class="up">+4.77%</td>
-<td style="text-align:right">0.006</td>
-<td style="text-align:right">0.250</td>
-<td style="text-align:right">0.001</td>
-<td style="text-align:right">0.250</td>
-<td style="text-align:right;font-weight:600">-0.502</td>
-<td><div class="score-bar"><div class="score-bar-fill" style="width:42%;background:#fbbf24"></div></div></td>
-</tr>
-<tr>
-<td style="text-align:center">45</td><td>515220</td><td>煤炭</td>
-<td><span class="badge badge-cat">A股周期</span></td>
-<td style="text-align:right">2.876</td>
-<td style="text-align:right">2.63</td>
-<td style="text-align:right" class="up">+9.50%</td>
+<td style="text-align:right">0.952</td>
+<td style="text-align:right">1.05</td>
+<td style="text-align:right" class="down">-9.03%</td>
+<td style="text-align:right">0.223</td>
+<td style="text-align:right">0.104</td>
 <td style="text-align:right">0.000</td>
-<td style="text-align:right">0.292</td>
-<td style="text-align:right">0.002</td>
-<td style="text-align:right">-0.108</td>
-<td style="text-align:right;font-weight:600">-0.571</td>
+<td style="text-align:right">-0.075</td>
+<td style="text-align:right;font-weight:600">-0.322</td>
+<td><div class="score-bar"><div class="score-bar-fill" style="width:45%;background:#fbbf24"></div></div></td>
+</tr>
+<tr>
+<td style="text-align:center">36</td><td>516110</td><td>汽车</td>
+<td><span class="badge badge-cat">A股制造</span></td>
+<td style="text-align:right">1.005</td>
+<td style="text-align:right">1.02</td>
+<td style="text-align:right" class="down">-1.02%</td>
+<td style="text-align:right">0.142</td>
+<td style="text-align:right">0.604</td>
+<td style="text-align:right">-0.003</td>
+<td style="text-align:right">0.098</td>
+<td style="text-align:right;font-weight:600">-0.338</td>
+<td><div class="score-bar"><div class="score-bar-fill" style="width:44%;background:#fbbf24"></div></div></td>
+</tr>
+<tr>
+<td style="text-align:center">37</td><td>159766</td><td>旅游</td>
+<td><span class="badge badge-cat">A股消费</span></td>
+<td style="text-align:right">0.528</td>
+<td style="text-align:right">0.52</td>
+<td style="text-align:right" class="up">+2.20%</td>
+<td style="text-align:right">0.121</td>
+<td style="text-align:right">0.688</td>
+<td style="text-align:right">-0.002</td>
+<td style="text-align:right">-0.130</td>
+<td style="text-align:right;font-weight:600">-0.374</td>
+<td><div class="score-bar"><div class="score-bar-fill" style="width:44%;background:#fbbf24"></div></div></td>
+</tr>
+<tr>
+<td style="text-align:center">38</td><td>513050</td><td>中概互联网</td>
+<td><span class="badge badge-cat">跨境</span></td>
+<td style="text-align:right">0.874</td>
+<td style="text-align:right">0.88</td>
+<td style="text-align:right" class="down">-1.08%</td>
+<td style="text-align:right">0.279</td>
+<td style="text-align:right">0.312</td>
+<td style="text-align:right">-0.006</td>
+<td style="text-align:right">-0.079</td>
+<td style="text-align:right;font-weight:600">-0.410</td>
+<td><div class="score-bar"><div class="score-bar-fill" style="width:43%;background:#fbbf24"></div></div></td>
+</tr>
+<tr>
+<td style="text-align:center">39</td><td>159227</td><td>航空航天</td>
+<td><span class="badge badge-cat">A股科技</span></td>
+<td style="text-align:right">0.855</td>
+<td style="text-align:right">0.87</td>
+<td style="text-align:right" class="down">-1.62%</td>
+<td style="text-align:right">0.299</td>
+<td style="text-align:right">0.208</td>
+<td style="text-align:right">-0.006</td>
+<td style="text-align:right">-0.157</td>
+<td style="text-align:right;font-weight:600">-0.449</td>
+<td><div class="score-bar"><div class="score-bar-fill" style="width:43%;background:#fbbf24"></div></div></td>
+</tr>
+<tr>
+<td style="text-align:center">40</td><td>588790</td><td>科创AI</td>
+<td><span class="badge badge-cat">A股科技</span></td>
+<td style="text-align:right">0.680</td>
+<td style="text-align:right">0.61</td>
+<td style="text-align:right" class="up">+10.93%</td>
+<td style="text-align:right">0.193</td>
+<td style="text-align:right">0.042</td>
+<td style="text-align:right">-0.000</td>
+<td style="text-align:right">-0.265</td>
+<td style="text-align:right;font-weight:600">-0.608</td>
 <td><div class="score-bar"><div class="score-bar-fill" style="width:40%;background:#fbbf24"></div></div></td>
 </tr>
 <tr>
-<td style="text-align:center">46</td><td>159842</td><td>券商</td>
-<td><span class="badge badge-cat">A股周期</span></td>
-<td style="text-align:right">1.015</td>
-<td style="text-align:right">1.08</td>
-<td style="text-align:right" class="down">-6.14%</td>
-<td style="text-align:right">0.016</td>
-<td style="text-align:right">0.417</td>
-<td style="text-align:right">-0.003</td>
-<td style="text-align:right">0.250</td>
-<td style="text-align:right;font-weight:600">-0.686</td>
-<td><div class="score-bar"><div class="score-bar-fill" style="width:39%;background:#fbbf24"></div></div></td>
-</tr>
-<tr>
-<td style="text-align:center">47</td><td>512720</td><td>计算机</td>
-<td><span class="badge badge-cat">A股科技</span></td>
-<td style="text-align:right">1.259</td>
-<td style="text-align:right">1.29</td>
-<td style="text-align:right" class="down">-2.16%</td>
-<td style="text-align:right">0.005</td>
-<td style="text-align:right">0.208</td>
-<td style="text-align:right">-0.002</td>
-<td style="text-align:right">0.594</td>
-<td style="text-align:right;font-weight:600">-0.691</td>
-<td><div class="score-bar"><div class="score-bar-fill" style="width:38%;background:#fbbf24"></div></div></td>
-</tr>
-<tr>
-<td style="text-align:center">48</td><td>159100</td><td>巴西</td>
+<td style="text-align:center">41</td><td>159509</td><td>纳指科技</td>
 <td><span class="badge badge-cat">跨境</span></td>
-<td style="text-align:right">1.075</td>
-<td style="text-align:right">1.07</td>
-<td style="text-align:right" class="up">+0.62%</td>
+<td style="text-align:right">2.705</td>
+<td style="text-align:right">2.99</td>
+<td style="text-align:right" class="down">-9.45%</td>
+<td style="text-align:right">0.128</td>
+<td style="text-align:right">0.188</td>
+<td style="text-align:right">-0.001</td>
+<td style="text-align:right">0.094</td>
+<td style="text-align:right;font-weight:600">-0.622</td>
+<td><div class="score-bar"><div class="score-bar-fill" style="width:40%;background:#fbbf24"></div></div></td>
+</tr>
+<tr>
+<td style="text-align:center">42</td><td>159996</td><td>家电</td>
+<td><span class="badge badge-cat">A股消费</span></td>
+<td style="text-align:right">1.416</td>
+<td style="text-align:right">1.33</td>
+<td style="text-align:right" class="up">+6.22%</td>
+<td style="text-align:right">0.018</td>
+<td style="text-align:right">0.854</td>
 <td style="text-align:right">0.001</td>
-<td style="text-align:right">0.646</td>
-<td style="text-align:right">-0.003</td>
-<td style="text-align:right">-0.053</td>
-<td style="text-align:right;font-weight:600">-0.739</td>
-<td><div class="score-bar"><div class="score-bar-fill" style="width:38%;background:#fbbf24"></div></div></td>
+<td style="text-align:right">-0.497</td>
+<td style="text-align:right;font-weight:600">-0.629</td>
+<td><div class="score-bar"><div class="score-bar-fill" style="width:40%;background:#fbbf24"></div></div></td>
+</tr>
+<tr>
+<td style="text-align:center">43</td><td>513120</td><td>港股创新药</td>
+<td><span class="badge badge-cat">A股医药</span></td>
+<td style="text-align:right">1.234</td>
+<td style="text-align:right">1.16</td>
+<td style="text-align:right" class="up">+6.65%</td>
+<td style="text-align:right">0.164</td>
+<td style="text-align:right">0.146</td>
+<td style="text-align:right">0.000</td>
+<td style="text-align:right">-0.666</td>
+<td style="text-align:right;font-weight:600">-0.844</td>
+<td><div class="score-bar"><div class="score-bar-fill" style="width:36%;background:#fbbf24"></div></div></td>
+</tr>
+<tr>
+<td style="text-align:center">44</td><td>159770</td><td>机器人</td>
+<td><span class="badge badge-cat">A股制造</span></td>
+<td style="text-align:right">0.882</td>
+<td style="text-align:right">0.82</td>
+<td style="text-align:right" class="up">+8.19%</td>
+<td style="text-align:right">0.138</td>
+<td style="text-align:right">0.125</td>
+<td style="text-align:right">-0.002</td>
+<td style="text-align:right">-0.213</td>
+<td style="text-align:right;font-weight:600">-0.868</td>
+<td><div class="score-bar"><div class="score-bar-fill" style="width:36%;background:#fbbf24"></div></div></td>
+</tr>
+<tr>
+<td style="text-align:center">45</td><td>512980</td><td>传媒</td>
+<td><span class="badge badge-cat">A股消费</span></td>
+<td style="text-align:right">0.754</td>
+<td style="text-align:right">0.76</td>
+<td style="text-align:right" class="down">-1.12%</td>
+<td style="text-align:right">0.153</td>
+<td style="text-align:right">0.167</td>
+<td style="text-align:right">-0.005</td>
+<td style="text-align:right">-0.169</td>
+<td style="text-align:right;font-weight:600">-0.969</td>
+<td><div class="score-bar"><div class="score-bar-fill" style="width:34%;background:#fbbf24"></div></div></td>
+</tr>
+<tr>
+<td style="text-align:center">46</td><td>560080</td><td>中药</td>
+<td><span class="badge badge-cat">A股医药</span></td>
+<td style="text-align:right">0.973</td>
+<td style="text-align:right">0.96</td>
+<td style="text-align:right" class="up">+1.87%</td>
+<td style="text-align:right">0.020</td>
+<td style="text-align:right">0.771</td>
+<td style="text-align:right">-0.002</td>
+<td style="text-align:right">-0.769</td>
+<td style="text-align:right;font-weight:600">-1.080</td>
+<td><div class="score-bar"><div class="score-bar-fill" style="width:32%;background:#ef4444"></div></div></td>
+</tr>
+<tr>
+<td style="text-align:center">47</td><td>159847</td><td>医疗</td>
+<td><span class="badge badge-cat">A股医药</span></td>
+<td style="text-align:right">0.405</td>
+<td style="text-align:right">0.40</td>
+<td style="text-align:right" class="up">+1.95%</td>
+<td style="text-align:right">0.031</td>
+<td style="text-align:right">0.458</td>
+<td style="text-align:right">-0.002</td>
+<td style="text-align:right">-0.509</td>
+<td style="text-align:right;font-weight:600">-1.208</td>
+<td><div class="score-bar"><div class="score-bar-fill" style="width:30%;background:#ef4444"></div></div></td>
+</tr>
+<tr>
+<td style="text-align:center">48</td><td>159502</td><td>标普生物科技</td>
+<td><span class="badge badge-cat">跨境</span></td>
+<td style="text-align:right">1.660</td>
+<td style="text-align:right">1.54</td>
+<td style="text-align:right" class="up">+7.95%</td>
+<td style="text-align:right">0.006</td>
+<td style="text-align:right">0.250</td>
+<td style="text-align:right">0.003</td>
+<td style="text-align:right">-0.724</td>
+<td style="text-align:right;font-weight:600">-1.216</td>
+<td><div class="score-bar"><div class="score-bar-fill" style="width:30%;background:#ef4444"></div></div></td>
 </tr>
 
         </tbody>
@@ -1354,9 +1506,9 @@ function switchTab(tabName) {
   document.querySelector('.tab[data-tab="'+tabName+'"]').classList.add('active');
   document.getElementById('section-'+tabName).classList.add('active');
 }
-const navDates = ["2023-12-28", "2023-12-29", "2024-01-02", "2024-01-03", "2024-01-04", "2024-01-05", "2024-01-08", "2024-01-09", "2024-01-10", "2024-01-11", "2024-01-12", "2024-01-15", "2024-01-16", "2024-01-17", "2024-01-18", "2024-01-19", "2024-01-22", "2024-01-23", "2024-01-24", "2024-01-25", "2024-01-26", "2024-01-29", "2024-01-30", "2024-01-31", "2024-02-01", "2024-02-02", "2024-02-05", "2024-02-06", "2024-02-07", "2024-02-08", "2024-02-19", "2024-02-20", "2024-02-21", "2024-02-22", "2024-02-23", "2024-02-26", "2024-02-27", "2024-02-28", "2024-02-29", "2024-03-01", "2024-03-04", "2024-03-05", "2024-03-06", "2024-03-07", "2024-03-08", "2024-03-11", "2024-03-12", "2024-03-13", "2024-03-14", "2024-03-15", "2024-03-18", "2024-03-19", "2024-03-20", "2024-03-21", "2024-03-22", "2024-03-25", "2024-03-26", "2024-03-27", "2024-03-28", "2024-03-29", "2024-04-01", "2024-04-02", "2024-04-03", "2024-04-08", "2024-04-09", "2024-04-10", "2024-04-11", "2024-04-12", "2024-04-15", "2024-04-16", "2024-04-17", "2024-04-18", "2024-04-19", "2024-04-22", "2024-04-23", "2024-04-24", "2024-04-25", "2024-04-26", "2024-04-29", "2024-04-30", "2024-05-06", "2024-05-07", "2024-05-08", "2024-05-09", "2024-05-10", "2024-05-13", "2024-05-14", "2024-05-15", "2024-05-16", "2024-05-17", "2024-05-20", "2024-05-21", "2024-05-22", "2024-05-23", "2024-05-24", "2024-05-27", "2024-05-28", "2024-05-29", "2024-05-30", "2024-05-31", "2024-06-03", "2024-06-04", "2024-06-05", "2024-06-06", "2024-06-07", "2024-06-11", "2024-06-12", "2024-06-13", "2024-06-14", "2024-06-17", "2024-06-18", "2024-06-19", "2024-06-20", "2024-06-21", "2024-06-24", "2024-06-25", "2024-06-26", "2024-06-27", "2024-06-28", "2024-07-01", "2024-07-02", "2024-07-03", "2024-07-04", "2024-07-05", "2024-07-08", "2024-07-09", "2024-07-10", "2024-07-11", "2024-07-12", "2024-07-15", "2024-07-16", "2024-07-17", "2024-07-18", "2024-07-19", "2024-07-22", "2024-07-23", "2024-07-24", "2024-07-25", "2024-07-26", "2024-07-29", "2024-07-30", "2024-07-31", "2024-08-01", "2024-08-02", "2024-08-05", "2024-08-06", "2024-08-07", "2024-08-08", "2024-08-09", "2024-08-12", "2024-08-13", "2024-08-14", "2024-08-15", "2024-08-16", "2024-08-19", "2024-08-20", "2024-08-21", "2024-08-22", "2024-08-23", "2024-08-26", "2024-08-27", "2024-08-28", "2024-08-29", "2024-08-30", "2024-09-02", "2024-09-03", "2024-09-04", "2024-09-05", "2024-09-06", "2024-09-09", "2024-09-10", "2024-09-11", "2024-09-12", "2024-09-13", "2024-09-18", "2024-09-19", "2024-09-20", "2024-09-23", "2024-09-24", "2024-09-25", "2024-09-26", "2024-09-27", "2024-09-30", "2024-10-08", "2024-10-09", "2024-10-10", "2024-10-11", "2024-10-14", "2024-10-15", "2024-10-16", "2024-10-17", "2024-10-18", "2024-10-21", "2024-10-22", "2024-10-23", "2024-10-24", "2024-10-25", "2024-10-28", "2024-10-29", "2024-10-30", "2024-10-31", "2024-11-01", "2024-11-04", "2024-11-05", "2024-11-06", "2024-11-07", "2024-11-08", "2024-11-11", "2024-11-12", "2024-11-13", "2024-11-14", "2024-11-15", "2024-11-18", "2024-11-19", "2024-11-20", "2024-11-21", "2024-11-22", "2024-11-25", "2024-11-26", "2024-11-27", "2024-11-28", "2024-11-29", "2024-12-02", "2024-12-03", "2024-12-04", "2024-12-05", "2024-12-06", "2024-12-09", "2024-12-10", "2024-12-11", "2024-12-12", "2024-12-13", "2024-12-16", "2024-12-17", "2024-12-18", "2024-12-19", "2024-12-20", "2024-12-23", "2024-12-24", "2024-12-25", "2024-12-26", "2024-12-27", "2024-12-30", "2024-12-31", "2025-01-02", "2025-01-03", "2025-01-06", "2025-01-07", "2025-01-08", "2025-01-09", "2025-01-10", "2025-01-13", "2025-01-14", "2025-01-15", "2025-01-16", "2025-01-17", "2025-01-20", "2025-01-21", "2025-01-22", "2025-01-23", "2025-01-24", "2025-01-27", "2025-02-05", "2025-02-06", "2025-02-07", "2025-02-10", "2025-02-11", "2025-02-12", "2025-02-13", "2025-02-14", "2025-02-17", "2025-02-18", "2025-02-19", "2025-02-20", "2025-02-21", "2025-02-24", "2025-02-25", "2025-02-26", "2025-02-27", "2025-02-28", "2025-03-03", "2025-03-04", "2025-03-05", "2025-03-06", "2025-03-07", "2025-03-10", "2025-03-11", "2025-03-12", "2025-03-13", "2025-03-14", "2025-03-17", "2025-03-18", "2025-03-19", "2025-03-20", "2025-03-21", "2025-03-24", "2025-03-25", "2025-03-26", "2025-03-27", "2025-03-28", "2025-03-31", "2025-04-01", "2025-04-02", "2025-04-03", "2025-04-07", "2025-04-08", "2025-04-09", "2025-04-10", "2025-04-11", "2025-04-14", "2025-04-15", "2025-04-16", "2025-04-17", "2025-04-18", "2025-04-21", "2025-04-22", "2025-04-23", "2025-04-24", "2025-04-25", "2025-04-28", "2025-04-29", "2025-04-30", "2025-05-06", "2025-05-07", "2025-05-08", "2025-05-09", "2025-05-12", "2025-05-13", "2025-05-14", "2025-05-15", "2025-05-16", "2025-05-19", "2025-05-20", "2025-05-21", "2025-05-22", "2025-05-23", "2025-05-26", "2025-05-27", "2025-05-28", "2025-05-29", "2025-05-30", "2025-06-03", "2025-06-04", "2025-06-05", "2025-06-06", "2025-06-09", "2025-06-10", "2025-06-11", "2025-06-12", "2025-06-13", "2025-06-16", "2025-06-17", "2025-06-18", "2025-06-19", "2025-06-20", "2025-06-23", "2025-06-24", "2025-06-25", "2025-06-26", "2025-06-27", "2025-06-30", "2025-07-01", "2025-07-02", "2025-07-03", "2025-07-04", "2025-07-07", "2025-07-08", "2025-07-09", "2025-07-10", "2025-07-11", "2025-07-14", "2025-07-15", "2025-07-16", "2025-07-17", "2025-07-18", "2025-07-21", "2025-07-22", "2025-07-23", "2025-07-24", "2025-07-25", "2025-07-28", "2025-07-29", "2025-07-30", "2025-07-31", "2025-08-01", "2025-08-04", "2025-08-05", "2025-08-06", "2025-08-07", "2025-08-08", "2025-08-11", "2025-08-12", "2025-08-13", "2025-08-14", "2025-08-15", "2025-08-18", "2025-08-19", "2025-08-20", "2025-08-21", "2025-08-22", "2025-08-25", "2025-08-26", "2025-08-27", "2025-08-28", "2025-08-29", "2025-09-01", "2025-09-02", "2025-09-03", "2025-09-04", "2025-09-05", "2025-09-08", "2025-09-09", "2025-09-10", "2025-09-11", "2025-09-12", "2025-09-15", "2025-09-16", "2025-09-17", "2025-09-18", "2025-09-19", "2025-09-22", "2025-09-23", "2025-09-24", "2025-09-25", "2025-09-26", "2025-09-29", "2025-09-30", "2025-10-09", "2025-10-10", "2025-10-13", "2025-10-14", "2025-10-15", "2025-10-16", "2025-10-17", "2025-10-20", "2025-10-21", "2025-10-22", "2025-10-23", "2025-10-24", "2025-10-27", "2025-10-28", "2025-10-29", "2025-10-30", "2025-10-31", "2025-11-03", "2025-11-04", "2025-11-05", "2025-11-06", "2025-11-07", "2025-11-10", "2025-11-11", "2025-11-12", "2025-11-13", "2025-11-14", "2025-11-17", "2025-11-18", "2025-11-19", "2025-11-20", "2025-11-21", "2025-11-24", "2025-11-25", "2025-11-26", "2025-11-27", "2025-11-28", "2025-12-01", "2025-12-02", "2025-12-03", "2025-12-04", "2025-12-05", "2025-12-08", "2025-12-09", "2025-12-10", "2025-12-11", "2025-12-12", "2025-12-15", "2025-12-16", "2025-12-17", "2025-12-18", "2025-12-19", "2025-12-22", "2025-12-23", "2025-12-24", "2025-12-25", "2025-12-26", "2025-12-29", "2025-12-30", "2025-12-31", "2026-01-05", "2026-01-06", "2026-01-07", "2026-01-08", "2026-01-09", "2026-01-12", "2026-01-13", "2026-01-14", "2026-01-15", "2026-01-16", "2026-01-19", "2026-01-20", "2026-01-21", "2026-01-22", "2026-01-23", "2026-01-26", "2026-01-27", "2026-01-28", "2026-01-29", "2026-01-30", "2026-02-02", "2026-02-03", "2026-02-04", "2026-02-05", "2026-02-06", "2026-02-09", "2026-02-10", "2026-02-11", "2026-02-12", "2026-02-13", "2026-02-24", "2026-02-25", "2026-02-26", "2026-02-27", "2026-03-02", "2026-03-03", "2026-03-04", "2026-03-05", "2026-03-06", "2026-03-09", "2026-03-10", "2026-03-11", "2026-03-12", "2026-03-13", "2026-03-16", "2026-03-17", "2026-03-18", "2026-03-19", "2026-03-20", "2026-03-23", "2026-03-24", "2026-03-25", "2026-03-26", "2026-03-27", "2026-03-30", "2026-03-31", "2026-04-01", "2026-04-02", "2026-04-03", "2026-04-07", "2026-04-08", "2026-04-09", "2026-04-10", "2026-04-13", "2026-04-14", "2026-04-15", "2026-04-16", "2026-04-17", "2026-04-20", "2026-04-21", "2026-04-22", "2026-04-23", "2026-04-24", "2026-04-27", "2026-04-28", "2026-04-29", "2026-04-30", "2026-05-06", "2026-05-07", "2026-05-08", "2026-05-11", "2026-05-12", "2026-05-13", "2026-05-14", "2026-05-15", "2026-05-18", "2026-05-19", "2026-05-20", "2026-05-21", "2026-05-22", "2026-05-25", "2026-05-26", "2026-05-27", "2026-05-28", "2026-05-29", "2026-06-01", "2026-06-02", "2026-06-03", "2026-06-04", "2026-06-05", "2026-06-08", "2026-06-09", "2026-06-10", "2026-06-11", "2026-06-12", "2026-06-15", "2026-06-16", "2026-06-17", "2026-06-18", "2026-06-22", "2026-06-23", "2026-06-24", "2026-06-25", "2026-06-26", "2026-06-29", "2026-06-30", "2026-07-01", "2026-07-02", "2026-07-03", "2026-07-06", "2026-07-07", "2026-07-08", "2026-07-09", "2026-07-10", "2026-07-13", "2026-07-14", "2026-07-15", "2026-07-16", "2026-07-17", "2026-07-20", "2026-07-21", "2026-07-22", "2026-07-23", "2026-07-24", "2026-07-27", "2026-07-28", "2026-07-29", "2026-07-30", "2026-07-31", "2026-08-03", "2026-08-04", "2026-08-05", "2026-08-06", "2026-08-07", "2026-08-10", "2026-08-11", "2026-08-12", "2026-08-13", "2026-08-14", "2026-08-17", "2026-08-18", "2026-08-19", "2026-08-20", "2026-08-21", "2026-08-24", "2026-08-25"];
-const navData = [1.0, 0.99985, 0.994057, 0.995805, 0.991152, 0.987061, 0.977085, 0.975899, 0.972931, 0.977694, 0.972954, 0.972359, 0.978317, 0.969434, 0.976008, 0.970665, 0.959323, 0.968384, 0.991128, 0.994638, 0.994055, 0.984721, 0.978832, 0.974684, 0.972899, 0.963361, 0.952523, 0.979929, 0.985261, 0.989386, 0.985279, 0.991171, 0.995272, 0.999939, 1.0011, 0.99646, 1.005201, 0.997113, 1.00818, 1.01106, 1.004166, 1.001853, 1.001853, 0.995475, 0.996642, 1.003053, 1.00537, 1.000747, 0.995523, 0.997857, 1.008919, 0.999705, 1.002611, 1.00377, 0.996245, 0.981079, 0.982264, 0.974572, 0.974572, 0.976958, 0.985287, 0.980567, 0.978196, 0.968687, 0.969888, 0.961496, 0.959077, 0.951196, 0.959143, 0.949442, 0.960468, 0.96289, 0.95987, 0.961082, 0.960477, 0.961082, 0.960477, 0.989546, 0.99484, 0.987233, 0.990182, 0.98783, 0.980167, 0.984326, 0.98965, 0.990826, 0.991414, 0.979667, 0.979073, 0.985616, 0.985616, 0.982662, 0.98444, 0.974382, 0.968404, 0.973216, 0.96783, 0.969033, 0.968432, 0.967831, 0.961812, 0.965446, 0.962429, 0.958192, 0.953936, 0.954546, 0.954546, 0.953326, 0.965548, 0.963738, 0.96797, 0.96195, 0.957104, 0.959539, 0.954074, 0.946744, 0.951669, 0.947382, 0.936924, 0.936924, 0.934435, 0.936306, 0.927591, 0.928219, 0.915031, 0.924589, 0.92522, 0.933413, 0.930914, 0.930914, 0.935299, 0.93717, 0.940281, 0.946484, 0.949565, 0.938509, 0.932915, 0.939168, 0.947243, 0.943547, 0.944784, 0.969484, 0.967076, 0.958021, 0.954973, 0.955585, 0.953752, 0.954976, 0.951919, 0.949466, 0.955615, 0.951338, 0.957476, 0.955036, 0.954425, 0.948919, 0.947688, 0.940294, 0.944641, 0.944641, 0.940314, 0.940314, 0.942798, 0.955806, 0.943584, 0.946679, 0.946679, 0.950382, 0.952841, 0.951615, 0.950387, 0.950716, 0.948513, 0.952194, 0.960053, 0.957057, 0.954421, 0.95623, 0.98874, 0.989262, 1.022597, 1.037719, 1.074165, 1.094491, 1.054731, 1.072942, 1.066568, 1.076426, 1.065221, 1.06465, 1.074909, 1.078433, 1.088534, 1.097555, 1.102365, 1.095371, 1.096057, 1.102326, 1.111425, 1.108664, 1.104956, 1.101414, 1.100084, 1.098132, 1.098136, 1.083062, 1.092272, 1.089307, 1.093356, 1.097598, 1.082845, 1.077938, 1.086985, 1.108193, 1.128022, 1.1283, 1.118615, 1.109517, 1.093106, 1.114122, 1.124791, 1.135914, 1.120678, 1.122444, 1.115904, 1.12969, 1.132298, 1.125234, 1.123205, 1.125628, 1.132825, 1.130039, 1.129701, 1.156692, 1.180306, 1.127376, 1.114816, 1.146059, 1.162413, 1.20144, 1.207802, 1.182966, 1.175832, 1.166198, 1.166764, 1.157189, 1.173661, 1.181375, 1.173498, 1.1699, 1.166301, 1.143265, 1.155514, 1.152653, 1.175716, 1.173564, 1.183294, 1.182569, 1.190863, 1.184025, 1.18727, 1.171585, 1.174872, 1.186276, 1.18187, 1.175993, 1.207224, 1.192328, 1.199076, 1.213458, 1.20066, 1.241778, 1.243316, 1.244501, 1.231377, 1.228155, 1.221866, 1.220185, 1.225576, 1.217647, 1.220625, 1.220528, 1.247489, 1.246306, 1.249654, 1.246628, 1.23269, 1.230936, 1.241081, 1.250657, 1.254644, 1.268861, 1.277229, 1.287722, 1.29791, 1.308287, 1.296728, 1.301674, 1.30988, 1.313714, 1.31333, 1.322682, 1.317361, 1.314039, 1.246727, 1.253812, 1.254261, 1.288522, 1.29822, 1.311782, 1.30885, 1.326451, 1.336387, 1.333619, 1.342044, 1.364505, 1.322171, 1.326215, 1.32218, 1.315023, 1.315301, 1.31158, 1.324983, 1.332923, 1.319947, 1.315714, 1.299622, 1.29534, 1.292212, 1.274427, 1.28165, 1.289267, 1.294782, 1.316694, 1.312971, 1.306675, 1.309307, 1.302749, 1.30157, 1.297299, 1.300942, 1.306763, 1.305529, 1.305088, 1.306987, 1.300791, 1.300915, 1.304278, 1.307392, 1.318159, 1.315386, 1.321166, 1.325052, 1.31428, 1.320836, 1.314613, 1.319788, 1.325598, 1.324836, 1.30454, 1.304398, 1.311513, 1.317566, 1.318295, 1.331606, 1.333143, 1.335923, 1.340402, 1.350342, 1.344062, 1.347267, 1.333645, 1.3341, 1.332528, 1.341756, 1.335762, 1.341555, 1.362834, 1.375223, 1.369802, 1.377479, 1.378128, 1.377794, 1.369015, 1.361254, 1.356432, 1.371237, 1.372152, 1.373378, 1.37684, 1.385066, 1.387691, 1.398092, 1.399784, 1.408104, 1.405841, 1.404153, 1.405651, 1.403748, 1.427779, 1.484608, 1.466745, 1.489278, 1.558293, 1.557683, 1.59907, 1.55391, 1.566952, 1.496575, 1.553777, 1.531246, 1.505767, 1.536758, 1.624391, 1.597795, 1.588048, 1.605494, 1.623259, 1.629576, 1.64012, 1.641024, 1.645078, 1.639417, 1.631664, 1.621377, 1.634605, 1.632932, 1.680037, 1.664874, 1.664625, 1.61982, 1.644075, 1.643007, 1.595377, 1.620715, 1.6327, 1.641907, 1.63379, 1.647075, 1.669121, 1.661365, 1.677838, 1.675345, 1.68524, 1.686216, 1.67885, 1.668961, 1.709116, 1.704478, 1.707097, 1.711213, 1.719616, 1.720052, 1.690597, 1.683577, 1.625518, 1.621525, 1.678505, 1.627739, 1.625105, 1.646311, 1.637103, 1.642248, 1.658244, 1.689796, 1.681931, 1.693518, 1.723993, 1.732295, 1.716401, 1.71035, 1.69501, 1.687446, 1.701456, 1.709917, 1.67562, 1.679139, 1.659689, 1.678521, 1.727584, 1.736353, 1.758877, 1.752686, 1.769296, 1.748132, 1.751419, 1.734398, 1.773944, 1.786308, 1.785318, 1.777206, 1.783771, 1.814107, 1.798926, 1.820117, 1.816287, 1.785302, 1.779486, 1.787474, 1.788178, 1.776508, 1.7888, 1.784906, 1.787153, 1.793751, 1.882527, 1.803795, 1.746039, 1.823834, 1.829335, 1.81857, 1.810279, 1.83283, 1.843951, 1.844324, 1.863757, 1.822424, 1.88649, 1.897615, 1.89521, 1.911041, 1.989592, 2.077826, 2.068518, 2.161802, 2.173016, 2.130274, 2.167658, 2.1516, 2.163667, 2.158696, 2.147307, 2.146555, 2.133226, 2.091515, 2.083513, 2.028576, 2.087795, 2.13274, 2.117092, 2.097988, 2.091052, 2.058378, 2.073552, 2.084331, 2.046317, 2.044825, 2.058435, 2.06559, 2.084257, 2.081779, 2.088188, 2.087859, 2.105607, 2.090153, 2.085008, 2.082198, 2.085315, 2.09534, 2.095532, 2.077982, 2.083251, 2.093715, 2.093119, 2.080141, 2.083491, 2.08725, 2.092236, 2.07425, 2.061229, 2.059048, 2.030566, 2.013, 2.019493, 2.016998, 2.00524, 1.986438, 1.991441, 1.984341, 1.994534, 1.969397, 2.01222, 2.018363, 1.998886, 1.983367, 1.955928, 1.960143, 1.937511, 1.928299, 1.941919, 1.931001, 1.951819, 1.947211, 1.92479, 1.903607, 1.886049, 1.889801, 1.888252, 1.864375, 1.861482, 1.828286, 1.882839, 1.854004, 1.892973, 1.897446, 1.896391, 1.90169, 1.886703, 1.88565, 1.878838, 1.894686, 1.886438, 1.891304, 1.910303, 1.913137, 1.899036, 1.924839, 1.919497, 1.925689, 1.926045, 1.914862, 1.920936, 1.928026, 1.938411, 1.929209, 1.938141, 1.953685, 1.95323, 1.961446, 1.954088, 1.947031, 1.958229, 1.949354, 1.955299, 1.937686, 1.946208, 1.956463, 1.958597, 1.922807, 1.931133, 1.929482, 1.891115, 1.932254];
-const benchData = [1.0, 1.001128, 0.99767, 0.993466, 0.990549, 0.983495, 0.97379, 0.980639, 0.976447, 0.985257, 0.980618, 0.983557, 0.980844, 0.963642, 0.967385, 0.965382, 0.951942, 0.961044, 0.967489, 0.977619, 0.971526, 0.966291, 0.958082, 0.942412, 0.941999, 0.935731, 0.926903, 0.950867, 0.958911, 0.968485, 0.982007, 0.982755, 0.987794, 0.99647, 1.001991, 1.000472, 1.010388, 1.000862, 1.013239, 1.01908, 1.024819, 1.018962, 1.020967, 1.014154, 1.023485, 1.028292, 1.03311, 1.031912, 1.030952, 1.030433, 1.037799, 1.030715, 1.033991, 1.03908, 1.029838, 1.020892, 1.022372, 1.012972, 1.01926, 1.023224, 1.034979, 1.030948, 1.025175, 1.019544, 1.022959, 1.019301, 1.018361, 1.016848, 1.017213, 0.99783, 1.009334, 1.011444, 1.001708, 1.00177, 1.001408, 1.013307, 1.010367, 1.024691, 1.03268, 1.02982, 1.043129, 1.043116, 1.036649, 1.043399, 1.047157, 1.046542, 1.048338, 1.044776, 1.04916, 1.054008, 1.059424, 1.053144, 1.055113, 1.044766, 1.032713, 1.042096, 1.03869, 1.035791, 1.028264, 1.029603, 1.030503, 1.034506, 1.030888, 1.030878, 1.030963, 1.026856, 1.029201, 1.029226, 1.03118, 1.027827, 1.03137, 1.028541, 1.023564, 1.020287, 1.009709, 1.007007, 1.018482, 1.008268, 1.011761, 1.015672, 1.011457, 1.013067, 1.008905, 1.009835, 1.001244, 1.010907, 1.007645, 1.019727, 1.017611, 1.016712, 1.018421, 1.0206, 1.018412, 1.013758, 1.011228, 0.999043, 0.989643, 0.981673, 0.98944, 0.992205, 0.986281, 1.005033, 1.00291, 0.986186, 0.959951, 0.970804, 0.973386, 0.971455, 0.973779, 0.974928, 0.977907, 0.975014, 0.980889, 0.98769, 0.985584, 0.983651, 0.980831, 0.977948, 0.976806, 0.979569, 0.975053, 0.974178, 0.974041, 0.985347, 0.97421, 0.978424, 0.966366, 0.96953, 0.963672, 0.957082, 0.958433, 0.957247, 0.960079, 0.958518, 0.960407, 0.970128, 0.971576, 0.972675, 0.994415, 0.998688, 1.02685, 1.05848, 1.112061, 1.13922, 1.09849, 1.106127, 1.084722, 1.098962, 1.085203, 1.080864, 1.077732, 1.10123, 1.104607, 1.109089, 1.11127, 1.10227, 1.110568, 1.118887, 1.112005, 1.10927, 1.108307, 1.100678, 1.111592, 1.127292, 1.132508, 1.152366, 1.148797, 1.157215, 1.148498, 1.145434, 1.129076, 1.116774, 1.110181, 1.120082, 1.126814, 1.124935, 1.104819, 1.108438, 1.105543, 1.1199, 1.114469, 1.123517, 1.130777, 1.133449, 1.129993, 1.133412, 1.141353, 1.141613, 1.146752, 1.147961, 1.156004, 1.141255, 1.135123, 1.132095, 1.137007, 1.129865, 1.126394, 1.125984, 1.133132, 1.133047, 1.136584, 1.13505, 1.133076, 1.119488, 1.105531, 1.094271, 1.098439, 1.10415, 1.10369, 1.110758, 1.099259, 1.087395, 1.111388, 1.108454, 1.119505, 1.12308, 1.131322, 1.136312, 1.135283, 1.137221, 1.14796, 1.13561, 1.139654, 1.154331, 1.161665, 1.162888, 1.161022, 1.167057, 1.166489, 1.172626, 1.173646, 1.170651, 1.178859, 1.176173, 1.185906, 1.182777, 1.170759, 1.18127, 1.181018, 1.149721, 1.15426, 1.153606, 1.157836, 1.173409, 1.166658, 1.163261, 1.155089, 1.158056, 1.155508, 1.173012, 1.175503, 1.182619, 1.179641, 1.178233, 1.166477, 1.16936, 1.167276, 1.166793, 1.165387, 1.159088, 1.144893, 1.15105, 1.150597, 1.1393, 1.048557, 1.057605, 1.060266, 1.094647, 1.09633, 1.107311, 1.104736, 1.097446, 1.100985, 1.10139, 1.107664, 1.109206, 1.119329, 1.113928, 1.120981, 1.118028, 1.118027, 1.121755, 1.136321, 1.135267, 1.138463, 1.134031, 1.144576, 1.148087, 1.159649, 1.146863, 1.148649, 1.148054, 1.156129, 1.15738, 1.151237, 1.145747, 1.145863, 1.144462, 1.142301, 1.154304, 1.145339, 1.147438, 1.155414, 1.160244, 1.160806, 1.169119, 1.165061, 1.171972, 1.170643, 1.158508, 1.164325, 1.162297, 1.160525, 1.1516, 1.14778, 1.150757, 1.167739, 1.180237, 1.17721, 1.180219, 1.188978, 1.187664, 1.186331, 1.191613, 1.190286, 1.187338, 1.197753, 1.195568, 1.202088, 1.206342, 1.205194, 1.20957, 1.208395, 1.218578, 1.223954, 1.231877, 1.238002, 1.239756, 1.250083, 1.245581, 1.248182, 1.251143, 1.24761, 1.236496, 1.231022, 1.234664, 1.244078, 1.248387, 1.248287, 1.24592, 1.254745, 1.257267, 1.270786, 1.264983, 1.276542, 1.287088, 1.284575, 1.290628, 1.289309, 1.303703, 1.323404, 1.316697, 1.303704, 1.312566, 1.315961, 1.319027, 1.310416, 1.299956, 1.286578, 1.309328, 1.318003, 1.313425, 1.31681, 1.331816, 1.333141, 1.335193, 1.341392, 1.346902, 1.33865, 1.338449, 1.342181, 1.337877, 1.349032, 1.351387, 1.339502, 1.353776, 1.362435, 1.38161, 1.365373, 1.354683, 1.340411, 1.357958, 1.360268, 1.336668, 1.350631, 1.364675, 1.360161, 1.361479, 1.371521, 1.386248, 1.378913, 1.393841, 1.382542, 1.379174, 1.387155, 1.370001, 1.368275, 1.382408, 1.375921, 1.386833, 1.38213, 1.383498, 1.392203, 1.372129, 1.368727, 1.351506, 1.350557, 1.34988, 1.317258, 1.326925, 1.337751, 1.345159, 1.345925, 1.351616, 1.358724, 1.352147, 1.348784, 1.352982, 1.361408, 1.363162, 1.351216, 1.35465, 1.343006, 1.353525, 1.346701, 1.331339, 1.344392, 1.338978, 1.349416, 1.360309, 1.357249, 1.364551, 1.368419, 1.373679, 1.367633, 1.36878, 1.366543, 1.390955, 1.409753, 1.411646, 1.407274, 1.419029, 1.438977, 1.433112, 1.437774, 1.432447, 1.42667, 1.425315, 1.419846, 1.423736, 1.434399, 1.445071, 1.438708, 1.440899, 1.4512, 1.458401, 1.443987, 1.399897, 1.430886, 1.437949, 1.421692, 1.415099, 1.440008, 1.44384, 1.44498, 1.45102, 1.440484, 1.451571, 1.459218, 1.460308, 1.465466, 1.454755, 1.426457, 1.40745, 1.422415, 1.433486, 1.417113, 1.433619, 1.436455, 1.431538, 1.420012, 1.418194, 1.404603, 1.413603, 1.385297, 1.370543, 1.318849, 1.347569, 1.36598, 1.349147, 1.357875, 1.349712, 1.335703, 1.366799, 1.347712, 1.338393, 1.342948, 1.391776, 1.378777, 1.391848, 1.389782, 1.403916, 1.405453, 1.422125, 1.416029, 1.424341, 1.425717, 1.429157, 1.420387, 1.41171, 1.417547, 1.411389, 1.423151, 1.420722, 1.444027, 1.456907, 1.453814, 1.463262, 1.452458, 1.464984, 1.445634, 1.430114, 1.418137, 1.424841, 1.417597, 1.409062, 1.418448, 1.429237, 1.426455, 1.416383, 1.408826, 1.411372, 1.41611, 1.416127, 1.412539, 1.399734, 1.389031, 1.356877, 1.373046, 1.359024, 1.34887, 1.367098, 1.394192, 1.388345, 1.388455, 1.384027, 1.398218, 1.369894, 1.375231, 1.377723, 1.350566, 1.368139, 1.373533, 1.382339, 1.366212, 1.388116, 1.387955, 1.370199, 1.362324, 1.370502, 1.374364, 1.347389, 1.357721, 1.369433, 1.358093, 1.316618, 1.326714, 1.347876, 1.345325, 1.354467, 1.32652, 1.346544, 1.325868, 1.339755, 1.32928, 1.353099, 1.352911, 1.365808, 1.384606, 1.38018, 1.38887, 1.398547, 1.389661, 1.392269, 1.386013, 1.385742, 1.399822, 1.394817, 1.365588, 1.378082, 1.373294, 1.366507, 1.374156];
+const navDates = ["2023-08-17", "2023-08-18", "2023-08-21", "2023-08-22", "2023-08-23", "2023-08-24", "2023-08-25", "2023-08-28", "2023-08-29", "2023-08-30", "2023-08-31", "2023-09-01", "2023-09-04", "2023-09-05", "2023-09-06", "2023-09-07", "2023-09-08", "2023-09-11", "2023-09-12", "2023-09-13", "2023-09-14", "2023-09-15", "2023-09-18", "2023-09-19", "2023-09-20", "2023-09-21", "2023-09-22", "2023-09-25", "2023-09-26", "2023-09-27", "2023-09-28", "2023-10-09", "2023-10-10", "2023-10-11", "2023-10-12", "2023-10-13", "2023-10-16", "2023-10-17", "2023-10-18", "2023-10-19", "2023-10-20", "2023-10-23", "2023-10-24", "2023-10-25", "2023-10-26", "2023-10-27", "2023-10-30", "2023-10-31", "2023-11-01", "2023-11-02", "2023-11-03", "2023-11-06", "2023-11-07", "2023-11-08", "2023-11-09", "2023-11-10", "2023-11-13", "2023-11-14", "2023-11-15", "2023-11-16", "2023-11-17", "2023-11-20", "2023-11-21", "2023-11-22", "2023-11-23", "2023-11-24", "2023-11-27", "2023-11-28", "2023-11-29", "2023-11-30", "2023-12-01", "2023-12-04", "2023-12-05", "2023-12-06", "2023-12-07", "2023-12-08", "2023-12-11", "2023-12-12", "2023-12-13", "2023-12-14", "2023-12-15", "2023-12-18", "2023-12-19", "2023-12-20", "2023-12-21", "2023-12-22", "2023-12-25", "2023-12-26", "2023-12-27", "2023-12-28", "2023-12-29", "2024-01-02", "2024-01-03", "2024-01-04", "2024-01-05", "2024-01-08", "2024-01-09", "2024-01-10", "2024-01-11", "2024-01-12", "2024-01-15", "2024-01-16", "2024-01-17", "2024-01-18", "2024-01-19", "2024-01-22", "2024-01-23", "2024-01-24", "2024-01-25", "2024-01-26", "2024-01-29", "2024-01-30", "2024-01-31", "2024-02-01", "2024-02-02", "2024-02-05", "2024-02-06", "2024-02-07", "2024-02-08", "2024-02-19", "2024-02-20", "2024-02-21", "2024-02-22", "2024-02-23", "2024-02-26", "2024-02-27", "2024-02-28", "2024-02-29", "2024-03-01", "2024-03-04", "2024-03-05", "2024-03-06", "2024-03-07", "2024-03-08", "2024-03-11", "2024-03-12", "2024-03-13", "2024-03-14", "2024-03-15", "2024-03-18", "2024-03-19", "2024-03-20", "2024-03-21", "2024-03-22", "2024-03-25", "2024-03-26", "2024-03-27", "2024-03-28", "2024-03-29", "2024-04-01", "2024-04-02", "2024-04-03", "2024-04-08", "2024-04-09", "2024-04-10", "2024-04-11", "2024-04-12", "2024-04-15", "2024-04-16", "2024-04-17", "2024-04-18", "2024-04-19", "2024-04-22", "2024-04-23", "2024-04-24", "2024-04-25", "2024-04-26", "2024-04-29", "2024-04-30", "2024-05-06", "2024-05-07", "2024-05-08", "2024-05-09", "2024-05-10", "2024-05-13", "2024-05-14", "2024-05-15", "2024-05-16", "2024-05-17", "2024-05-20", "2024-05-21", "2024-05-22", "2024-05-23", "2024-05-24", "2024-05-27", "2024-05-28", "2024-05-29", "2024-05-30", "2024-05-31", "2024-06-03", "2024-06-04", "2024-06-05", "2024-06-06", "2024-06-07", "2024-06-11", "2024-06-12", "2024-06-13", "2024-06-14", "2024-06-17", "2024-06-18", "2024-06-19", "2024-06-20", "2024-06-21", "2024-06-24", "2024-06-25", "2024-06-26", "2024-06-27", "2024-06-28", "2024-07-01", "2024-07-02", "2024-07-03", "2024-07-04", "2024-07-05", "2024-07-08", "2024-07-09", "2024-07-10", "2024-07-11", "2024-07-12", "2024-07-15", "2024-07-16", "2024-07-17", "2024-07-18", "2024-07-19", "2024-07-22", "2024-07-23", "2024-07-24", "2024-07-25", "2024-07-26", "2024-07-29", "2024-07-30", "2024-07-31", "2024-08-01", "2024-08-02", "2024-08-05", "2024-08-06", "2024-08-07", "2024-08-08", "2024-08-09", "2024-08-12", "2024-08-13", "2024-08-14", "2024-08-15", "2024-08-16", "2024-08-19", "2024-08-20", "2024-08-21", "2024-08-22", "2024-08-23", "2024-08-26", "2024-08-27", "2024-08-28", "2024-08-29", "2024-08-30", "2024-09-02", "2024-09-03", "2024-09-04", "2024-09-05", "2024-09-06", "2024-09-09", "2024-09-10", "2024-09-11", "2024-09-12", "2024-09-13", "2024-09-18", "2024-09-19", "2024-09-20", "2024-09-23", "2024-09-24", "2024-09-25", "2024-09-26", "2024-09-27", "2024-09-30", "2024-10-08", "2024-10-09", "2024-10-10", "2024-10-11", "2024-10-14", "2024-10-15", "2024-10-16", "2024-10-17", "2024-10-18", "2024-10-21", "2024-10-22", "2024-10-23", "2024-10-24", "2024-10-25", "2024-10-28", "2024-10-29", "2024-10-30", "2024-10-31", "2024-11-01", "2024-11-04", "2024-11-05", "2024-11-06", "2024-11-07", "2024-11-08", "2024-11-11", "2024-11-12", "2024-11-13", "2024-11-14", "2024-11-15", "2024-11-18", "2024-11-19", "2024-11-20", "2024-11-21", "2024-11-22", "2024-11-25", "2024-11-26", "2024-11-27", "2024-11-28", "2024-11-29", "2024-12-02", "2024-12-03", "2024-12-04", "2024-12-05", "2024-12-06", "2024-12-09", "2024-12-10", "2024-12-11", "2024-12-12", "2024-12-13", "2024-12-16", "2024-12-17", "2024-12-18", "2024-12-19", "2024-12-20", "2024-12-23", "2024-12-24", "2024-12-25", "2024-12-26", "2024-12-27", "2024-12-30", "2024-12-31", "2025-01-02", "2025-01-03", "2025-01-06", "2025-01-07", "2025-01-08", "2025-01-09", "2025-01-10", "2025-01-13", "2025-01-14", "2025-01-15", "2025-01-16", "2025-01-17", "2025-01-20", "2025-01-21", "2025-01-22", "2025-01-23", "2025-01-24", "2025-01-27", "2025-02-05", "2025-02-06", "2025-02-07", "2025-02-10", "2025-02-11", "2025-02-12", "2025-02-13", "2025-02-14", "2025-02-17", "2025-02-18", "2025-02-19", "2025-02-20", "2025-02-21", "2025-02-24", "2025-02-25", "2025-02-26", "2025-02-27", "2025-02-28", "2025-03-03", "2025-03-04", "2025-03-05", "2025-03-06", "2025-03-07", "2025-03-10", "2025-03-11", "2025-03-12", "2025-03-13", "2025-03-14", "2025-03-17", "2025-03-18", "2025-03-19", "2025-03-20", "2025-03-21", "2025-03-24", "2025-03-25", "2025-03-26", "2025-03-27", "2025-03-28", "2025-03-31", "2025-04-01", "2025-04-02", "2025-04-03", "2025-04-07", "2025-04-08", "2025-04-09", "2025-04-10", "2025-04-11", "2025-04-14", "2025-04-15", "2025-04-16", "2025-04-17", "2025-04-18", "2025-04-21", "2025-04-22", "2025-04-23", "2025-04-24", "2025-04-25", "2025-04-28", "2025-04-29", "2025-04-30", "2025-05-06", "2025-05-07", "2025-05-08", "2025-05-09", "2025-05-12", "2025-05-13", "2025-05-14", "2025-05-15", "2025-05-16", "2025-05-19", "2025-05-20", "2025-05-21", "2025-05-22", "2025-05-23", "2025-05-26", "2025-05-27", "2025-05-28", "2025-05-29", "2025-05-30", "2025-06-03", "2025-06-04", "2025-06-05", "2025-06-06", "2025-06-09", "2025-06-10", "2025-06-11", "2025-06-12", "2025-06-13", "2025-06-16", "2025-06-17", "2025-06-18", "2025-06-19", "2025-06-20", "2025-06-23", "2025-06-24", "2025-06-25", "2025-06-26", "2025-06-27", "2025-06-30", "2025-07-01", "2025-07-02", "2025-07-03", "2025-07-04", "2025-07-07", "2025-07-08", "2025-07-09", "2025-07-10", "2025-07-11", "2025-07-14", "2025-07-15", "2025-07-16", "2025-07-17", "2025-07-18", "2025-07-21", "2025-07-22", "2025-07-23", "2025-07-24", "2025-07-25", "2025-07-28", "2025-07-29", "2025-07-30", "2025-07-31", "2025-08-01", "2025-08-04", "2025-08-05", "2025-08-06", "2025-08-07", "2025-08-08", "2025-08-11", "2025-08-12", "2025-08-13", "2025-08-14", "2025-08-15", "2025-08-18", "2025-08-19", "2025-08-20", "2025-08-21", "2025-08-22", "2025-08-25", "2025-08-26", "2025-08-27", "2025-08-28", "2025-08-29", "2025-09-01", "2025-09-02", "2025-09-03", "2025-09-04", "2025-09-05", "2025-09-08", "2025-09-09", "2025-09-10", "2025-09-11", "2025-09-12", "2025-09-15", "2025-09-16", "2025-09-17", "2025-09-18", "2025-09-19", "2025-09-22", "2025-09-23", "2025-09-24", "2025-09-25", "2025-09-26", "2025-09-29", "2025-09-30", "2025-10-09", "2025-10-10", "2025-10-13", "2025-10-14", "2025-10-15", "2025-10-16", "2025-10-17", "2025-10-20", "2025-10-21", "2025-10-22", "2025-10-23", "2025-10-24", "2025-10-27", "2025-10-28", "2025-10-29", "2025-10-30", "2025-10-31", "2025-11-03", "2025-11-04", "2025-11-05", "2025-11-06", "2025-11-07", "2025-11-10", "2025-11-11", "2025-11-12", "2025-11-13", "2025-11-14", "2025-11-17", "2025-11-18", "2025-11-19", "2025-11-20", "2025-11-21", "2025-11-24", "2025-11-25", "2025-11-26", "2025-11-27", "2025-11-28", "2025-12-01", "2025-12-02", "2025-12-03", "2025-12-04", "2025-12-05", "2025-12-08", "2025-12-09", "2025-12-10", "2025-12-11", "2025-12-12", "2025-12-15", "2025-12-16", "2025-12-17", "2025-12-18", "2025-12-19", "2025-12-22", "2025-12-23", "2025-12-24", "2025-12-25", "2025-12-26", "2025-12-29", "2025-12-30", "2025-12-31", "2026-01-05", "2026-01-06", "2026-01-07", "2026-01-08", "2026-01-09", "2026-01-12", "2026-01-13", "2026-01-14", "2026-01-15", "2026-01-16", "2026-01-19", "2026-01-20", "2026-01-21", "2026-01-22", "2026-01-23", "2026-01-26", "2026-01-27", "2026-01-28", "2026-01-29", "2026-01-30", "2026-02-02", "2026-02-03", "2026-02-04", "2026-02-05", "2026-02-06", "2026-02-09", "2026-02-10", "2026-02-11", "2026-02-12", "2026-02-13", "2026-02-24", "2026-02-25", "2026-02-26", "2026-02-27", "2026-03-02", "2026-03-03", "2026-03-04", "2026-03-05", "2026-03-06", "2026-03-09", "2026-03-10", "2026-03-11", "2026-03-12", "2026-03-13", "2026-03-16", "2026-03-17", "2026-03-18", "2026-03-19", "2026-03-20", "2026-03-23", "2026-03-24", "2026-03-25", "2026-03-26", "2026-03-27", "2026-03-30", "2026-03-31", "2026-04-01", "2026-04-02", "2026-04-03", "2026-04-07", "2026-04-08", "2026-04-09", "2026-04-10", "2026-04-13", "2026-04-14", "2026-04-15", "2026-04-16", "2026-04-17", "2026-04-20", "2026-04-21", "2026-04-22", "2026-04-23", "2026-04-24", "2026-04-27", "2026-04-28", "2026-04-29", "2026-04-30", "2026-05-06", "2026-05-07", "2026-05-08", "2026-05-11", "2026-05-12", "2026-05-13", "2026-05-14", "2026-05-15", "2026-05-18", "2026-05-19", "2026-05-20", "2026-05-21", "2026-05-22", "2026-05-25", "2026-05-26", "2026-05-27", "2026-05-28", "2026-05-29", "2026-06-01", "2026-06-02", "2026-06-03", "2026-06-04", "2026-06-05", "2026-06-08", "2026-06-09", "2026-06-10", "2026-06-11", "2026-06-12", "2026-06-15", "2026-06-16", "2026-06-17", "2026-06-18", "2026-06-22", "2026-06-23", "2026-06-24", "2026-06-25", "2026-06-26", "2026-06-29", "2026-06-30", "2026-07-01", "2026-07-02", "2026-07-03", "2026-07-06", "2026-07-07", "2026-07-08", "2026-07-09", "2026-07-10", "2026-07-13", "2026-07-14", "2026-07-15", "2026-07-16", "2026-07-17", "2026-07-20", "2026-07-21", "2026-07-22", "2026-07-23", "2026-07-24", "2026-07-27", "2026-07-28", "2026-07-29", "2026-07-30", "2026-07-31", "2026-08-03", "2026-08-04", "2026-08-05", "2026-08-06", "2026-08-07", "2026-08-10", "2026-08-11", "2026-08-12", "2026-08-13", "2026-08-14", "2026-08-17", "2026-08-18", "2026-08-19", "2026-08-20", "2026-08-21", "2026-08-24", "2026-08-25", "2026-08-26", "2026-08-27", "2026-08-28", "2026-08-31", "2026-09-01", "2026-09-02", "2026-09-03", "2026-09-04", "2026-09-07", "2026-09-08", "2026-09-09", "2026-09-10", "2026-09-11", "2026-09-14", "2026-09-15", "2026-09-16", "2026-09-17", "2026-09-18", "2026-09-21", "2026-09-22", "2026-09-23", "2026-09-24", "2026-09-28", "2026-09-29", "2026-09-30", "2026-10-08", "2026-10-09", "2026-10-12", "2026-10-13", "2026-10-14", "2026-10-15", "2026-10-16", "2026-10-19", "2026-10-20", "2026-10-21", "2026-10-22", "2026-10-23", "2026-10-26", "2026-10-27", "2026-10-28", "2026-10-29", "2026-10-30", "2026-11-02", "2026-11-03", "2026-11-04", "2026-11-05", "2026-11-06", "2026-11-09", "2026-11-10", "2026-11-11", "2026-11-12", "2026-11-13", "2026-11-16", "2026-11-17", "2026-11-18", "2026-11-19", "2026-11-20", "2026-11-23", "2026-11-24", "2026-11-25", "2026-11-26", "2026-11-27", "2026-11-30", "2026-12-01", "2026-12-02", "2026-12-03", "2026-12-04", "2026-12-07", "2026-12-08"];
+const navData = [1.0, 0.99985, 0.983476, 0.990761, 0.97733, 0.98571, 0.987788, 1.000226, 0.998178, 0.982277, 0.974456, 0.975508, 0.978658, 0.973948, 0.97237, 0.96921, 0.971852, 0.978703, 0.973993, 0.968208, 0.970324, 0.968741, 0.967683, 0.968212, 0.965567, 0.962914, 0.976746, 0.966255, 0.965724, 0.967316, 0.963608, 0.957227, 0.956156, 0.954548, 0.959917, 0.955646, 0.954573, 0.961016, 0.959949, 0.959415, 0.958881, 0.948191, 0.962246, 0.961714, 0.961714, 0.964912, 0.961724, 0.963323, 0.962259, 0.958529, 0.962808, 0.981979, 0.983546, 0.978331, 0.976759, 0.977284, 0.975184, 0.982548, 0.982026, 0.978892, 0.979416, 0.977845, 0.978369, 0.973126, 0.97418, 0.969968, 0.963092, 0.96256, 0.958296, 0.959367, 0.962575, 0.962042, 0.956176, 0.953493, 0.955645, 0.954035, 0.95995, 0.959416, 0.952999, 0.951383, 0.951923, 0.950306, 0.949766, 0.936799, 0.937895, 0.935706, 0.931867, 0.927461, 0.930781, 0.941258, 0.941258, 0.935805, 0.93745, 0.93307, 0.929219, 0.919827, 0.918711, 0.915917, 0.920401, 0.915938, 0.915378, 0.920987, 0.912624, 0.918813, 0.913783, 0.903106, 0.911636, 0.933047, 0.936352, 0.935803, 0.927016, 0.921471, 0.917567, 0.915886, 0.906907, 0.896704, 0.922505, 0.927524, 0.931408, 0.927541, 0.933088, 0.936948, 0.941342, 0.942435, 0.938067, 0.946296, 0.938682, 0.949099, 0.951811, 0.945322, 0.943143, 0.943143, 0.93714, 0.938238, 0.944274, 0.946454, 0.942103, 0.937185, 0.939382, 0.949795, 0.941121, 0.943857, 0.944948, 0.937864, 0.923587, 0.924703, 0.917461, 0.917461, 0.919707, 0.927549, 0.923105, 0.920873, 0.911922, 0.913052, 0.905151, 0.902874, 0.895455, 0.902936, 0.893804, 0.904184, 0.906464, 0.903621, 0.904762, 0.904192, 0.904762, 0.904192, 0.931558, 0.936542, 0.92938, 0.932156, 0.929942, 0.922452, 0.924238, 0.942734, 0.937804, 0.944467, 0.949057, 0.954518, 0.962794, 0.968343, 0.965751, 0.962372, 0.945287, 0.946115, 0.954038, 0.954266, 0.958517, 0.944868, 0.943827, 0.940754, 0.945715, 0.929343, 0.934562, 0.940456, 0.923324, 0.923245, 0.918927, 0.921921, 0.908686, 0.91087, 0.920465, 0.922921, 0.922178, 0.922458, 0.922045, 0.922791, 0.918688, 0.938062, 0.94559, 0.944536, 0.946931, 0.948448, 0.944746, 0.953515, 0.963146, 0.955487, 0.964559, 0.958633, 0.964173, 0.964052, 0.96351, 0.960342, 0.965476, 0.95278, 0.945141, 0.951584, 0.931388, 0.939161, 0.955955, 0.954167, 0.956149, 0.965454, 0.941901, 0.879037, 0.892406, 0.901774, 0.902483, 0.90222, 0.893769, 0.881841, 0.878106, 0.887765, 0.882968, 0.882572, 0.880662, 0.880167, 0.877457, 0.876519, 0.880668, 0.868655, 0.868331, 0.86448, 0.873717, 0.863381, 0.860008, 0.846538, 0.845852, 0.836666, 0.820231, 0.819695, 0.809248, 0.811913, 0.811027, 0.810834, 0.822933, 0.82096, 0.82743, 0.871936, 0.883393, 0.912216, 0.931416, 0.971408, 0.993501, 0.957305, 0.973988, 0.968047, 0.977216, 0.966885, 0.96657, 0.975694, 0.978989, 0.98801, 0.996198, 1.000659, 0.99425, 0.995038, 0.992878, 0.990112, 0.978653, 0.971737, 0.96535, 0.971068, 0.974991, 0.985403, 0.977596, 0.977889, 0.979185, 0.982915, 0.986784, 0.973332, 0.969016, 0.977241, 0.996138, 1.01457, 1.015422, 1.005241, 0.997027, 0.97062, 0.996789, 0.987303, 1.003294, 1.006529, 1.018141, 1.017463, 1.026186, 1.020721, 1.022238, 1.02105, 1.02046, 1.027324, 1.026438, 1.028579, 1.02474, 1.021606, 0.996361, 0.990249, 1.005748, 1.004114, 1.011157, 1.009062, 1.007083, 1.00101, 0.992809, 0.99329, 0.985139, 0.999162, 1.005729, 0.999023, 0.99596, 0.992896, 0.973285, 0.983713, 0.981277, 1.000912, 0.99908, 1.007363, 1.006746, 1.013807, 1.007985, 1.010747, 0.997395, 1.000193, 1.009901, 1.006302, 0.99987, 1.004931, 1.004973, 1.013836, 1.018616, 1.013675, 1.02368, 1.024969, 1.026076, 1.015132, 1.012367, 1.007394, 1.005792, 1.010413, 1.003915, 1.00631, 1.00626, 1.028517, 1.027368, 1.030257, 1.027572, 1.016226, 1.014902, 1.023073, 1.031113, 1.03441, 1.046091, 1.052918, 1.061527, 1.069845, 1.078564, 1.068926, 1.072628, 1.079604, 1.082856, 1.082545, 1.090173, 1.085725, 1.08297, 1.027593, 1.033361, 1.033814, 1.061933, 1.069804, 1.081035, 1.078831, 1.090619, 1.094388, 1.090076, 1.10269, 1.127402, 1.085538, 1.093666, 1.088348, 1.078635, 1.08403, 1.079141, 1.094174, 1.10071, 1.089964, 1.086292, 1.073013, 1.069755, 1.071323, 1.054004, 1.060011, 1.06633, 1.070866, 1.088981, 1.085918, 1.080574, 1.082765, 1.077352, 1.076257, 1.072783, 1.075939, 1.080567, 1.079531, 1.079254, 1.080888, 1.07567, 1.075862, 1.078613, 1.08113, 1.090216, 1.087802, 1.092971, 1.097355, 1.086883, 1.09697, 1.08915, 1.094973, 1.100174, 1.099707, 1.09185, 1.092883, 1.097537, 1.097197, 1.107445, 1.12251, 1.128935, 1.149162, 1.14712, 1.160429, 1.14946, 1.149902, 1.147508, 1.141151, 1.138507, 1.146116, 1.149629, 1.152987, 1.150843, 1.146592, 1.141234, 1.139878, 1.139382, 1.13946, 1.132199, 1.125781, 1.121793, 1.134037, 1.134794, 1.135808, 1.138671, 1.145474, 1.147645, 1.156247, 1.157646, 1.164527, 1.162655, 1.161259, 1.162498, 1.161098, 1.163005, 1.182068, 1.178215, 1.170158, 1.172433, 1.171385, 1.172062, 1.173812, 1.167, 1.158682, 1.172371, 1.185289, 1.176388, 1.17244, 1.185469, 1.184438, 1.188125, 1.195742, 1.212751, 1.217312, 1.222264, 1.224731, 1.227945, 1.222984, 1.223079, 1.216541, 1.22353, 1.226482, 1.262101, 1.25067, 1.250483, 1.216825, 1.235045, 1.234244, 1.198463, 1.217497, 1.226501, 1.233417, 1.227319, 1.237299, 1.253861, 1.248034, 1.260409, 1.258489, 1.265697, 1.266438, 1.261139, 1.253493, 1.283652, 1.280168, 1.282135, 1.285227, 1.291538, 1.291865, 1.269743, 1.264471, 1.220864, 1.217866, 1.260661, 1.222533, 1.220555, 1.236482, 1.229566, 1.233615, 1.242041, 1.259179, 1.268769, 1.267071, 1.289871, 1.296083, 1.284191, 1.279664, 1.268187, 1.262528, 1.27301, 1.27934, 1.253679, 1.256312, 1.24176, 1.25585, 1.292558, 1.299119, 1.315971, 1.311339, 1.323767, 1.307932, 1.310391, 1.297656, 1.327244, 1.336495, 1.335754, 1.329685, 1.335072, 1.360635, 1.346865, 1.361293, 1.355987, 1.331373, 1.326057, 1.334461, 1.330613, 1.320934, 1.329079, 1.324676, 1.322295, 1.327176, 1.419888, 1.347436, 1.290311, 1.338139, 1.350012, 1.360592, 1.354781, 1.371657, 1.37998, 1.380259, 1.394803, 1.36387, 1.411816, 1.420142, 1.418341, 1.430189, 1.488975, 1.555008, 1.548043, 1.617854, 1.626003, 1.620976, 1.621071, 1.634367, 1.643533, 1.639757, 1.631106, 1.630534, 1.627513, 1.612477, 1.606308, 1.563953, 1.609609, 1.64426, 1.632196, 1.617468, 1.61212, 1.586929, 1.598868, 1.598077, 1.58617, 1.586927, 1.604428, 1.606296, 1.639771, 1.642461, 1.653354, 1.676998, 1.687704, 1.666705, 1.672109, 1.671322, 1.668168, 1.659897, 1.659701, 1.65532, 1.653787, 1.657125, 1.664116, 1.6663, 1.685722, 1.689921, 1.689688, 1.677757, 1.670855, 1.657007, 1.63728, 1.616575, 1.620781, 1.613974, 1.602028, 1.592559, 1.585504, 1.58471, 1.572373, 1.558786, 1.598428, 1.617603, 1.608897, 1.588302, 1.566904, 1.565069, 1.539273, 1.535697, 1.527345, 1.516609, 1.532739, 1.557546, 1.547855, 1.536053, 1.526542, 1.526942, 1.517362, 1.513383, 1.5049, 1.474942, 1.512946, 1.496072, 1.526659, 1.532537, 1.540656, 1.550322, 1.535528, 1.532564, 1.52584, 1.534755, 1.525864, 1.54713, 1.554443, 1.542382, 1.533879, 1.566023, 1.56258, 1.568486, 1.575657, 1.56265, 1.576643, 1.574083, 1.59156, 1.598265, 1.640779, 1.660273, 1.669847, 1.68278, 1.678895, 1.676445, 1.681765, 1.688444, 1.686332, 1.679064, 1.681616, 1.69243, 1.701179, 1.646151, 1.647896, 1.651023, 1.633451, 1.668984, 1.665884, 1.671408, 1.66421, 1.657308, 1.653665, 1.632915, 1.637799, 1.650901, 1.643585, 1.651888, 1.656188, 1.645568, 1.637173, 1.633502, 1.629979, 1.627756, 1.626688, 1.640478, 1.655971, 1.658616, 1.649417, 1.637849, 1.63063, 1.635166, 1.650442, 1.667985, 1.657636, 1.683832, 1.677751, 1.679429, 1.639725, 1.663901, 1.667156, 1.64694, 1.61872, 1.58297, 1.571569, 1.589403, 1.592331, 1.582594, 1.553819, 1.58462, 1.59999, 1.637279, 1.634094, 1.680504, 1.698, 1.716206, 1.722974, 1.717129, 1.702591, 1.710813, 1.72435, 1.719753, 1.712312, 1.701634, 1.682174, 1.680382, 1.694636, 1.683811, 1.702758, 1.707343, 1.698424, 1.694085, 1.683768, 1.690769, 1.685441, 1.695458, 1.688699];
+const benchData = [1.0, 0.99057, 0.986373, 0.990608, 0.982518, 0.989098, 0.980619, 0.987413, 0.997818, 0.999504, 0.997577, 0.999795, 1.007061, 1.003874, 1.002226, 0.993575, 0.991641, 0.997292, 0.997648, 0.992532, 0.993325, 0.993846, 0.993744, 0.990412, 0.986688, 0.979641, 0.988402, 0.985496, 0.982321, 0.98465, 0.984252, 0.982212, 0.979236, 0.982892, 0.988932, 0.983159, 0.977778, 0.97984, 0.974001, 0.964952, 0.960208, 0.95183, 0.956677, 0.960568, 0.958269, 0.967606, 0.9733, 0.969521, 0.968968, 0.968188, 0.975486, 0.98564, 0.983995, 0.984293, 0.985427, 0.980752, 0.983578, 0.985372, 0.991904, 0.986464, 0.987133, 0.988296, 0.988092, 0.981191, 0.985175, 0.981613, 0.97927, 0.981415, 0.976873, 0.977984, 0.978094, 0.974306, 0.96034, 0.96544, 0.962551, 0.965813, 0.970034, 0.972214, 0.965683, 0.967239, 0.966896, 0.962187, 0.962706, 0.958306, 0.960164, 0.955058, 0.95685, 0.953452, 0.957591, 0.968221, 0.969257, 0.965883, 0.961834, 0.95878, 0.95183, 0.94221, 0.948838, 0.944677, 0.95339, 0.948732, 0.951556, 0.948856, 0.931808, 0.935505, 0.933464, 0.920034, 0.928915, 0.935466, 0.945684, 0.939772, 0.934667, 0.926317, 0.910868, 0.910493, 0.90427, 0.8955, 0.919326, 0.927475, 0.936847, 0.950261, 0.950882, 0.956177, 0.964787, 0.970224, 0.968509, 0.978353, 0.968907, 0.981147, 0.986963, 0.992509, 0.986825, 0.988717, 0.982115, 0.991153, 0.995899, 1.000868, 0.999578, 0.998603, 0.998245, 1.005373, 0.998653, 1.001758, 1.006791, 0.997598, 0.988758, 0.990149, 0.980839, 0.987013, 0.990992, 1.002681, 0.998647, 0.993139, 0.987345, 0.990694, 0.986991, 0.98616, 0.984623, 0.985253, 0.966114, 0.977512, 0.979638, 0.970029, 0.970076, 0.969629, 0.981337, 0.978387, 0.99251, 1.000435, 0.997555, 1.01086, 1.010864, 1.004507, 1.01106, 1.01474, 1.013924, 1.015624, 1.012104, 1.016478, 1.021367, 1.026801, 1.020581, 1.02251, 1.0122, 1.000273, 1.009523, 1.006078, 1.003328, 0.99578, 0.997204, 0.997888, 1.001826, 0.9981, 0.998001, 0.998036, 0.993887, 0.996232, 0.99613, 0.998053, 0.994702, 0.998074, 0.995229, 0.990319, 0.986933, 0.976523, 0.973812, 0.985116, 0.97503, 0.978211, 0.982183, 0.978145, 0.979614, 0.975337, 0.976169, 0.967526, 0.977015, 0.97369, 0.985735, 0.983731, 0.982851, 0.984541, 0.986699, 0.984554, 0.980279, 0.977524, 0.965279, 0.956051, 0.94825, 0.955889, 0.958397, 0.952636, 0.971248, 0.968951, 0.952607, 0.927242, 0.937822, 0.940404, 0.938658, 0.940763, 0.941868, 0.944707, 0.941663, 0.947423, 0.954015, 0.951911, 0.949715, 0.946851, 0.943811, 0.942746, 0.945409, 0.940988, 0.93997, 0.940028, 0.951411, 0.940212, 0.944439, 0.932642, 0.935706, 0.92973, 0.923109, 0.924489, 0.923251, 0.925785, 0.92411, 0.925882, 0.935625, 0.937073, 0.93826, 0.960189, 0.964571, 0.993041, 1.02495, 1.078268, 1.105156, 1.06419, 1.071792, 1.050434, 1.064632, 1.050764, 1.046532, 1.043202, 1.066496, 1.069818, 1.074257, 1.076501, 1.06748, 1.075717, 1.084349, 1.077184, 1.074438, 1.073561, 1.0663, 1.076968, 1.092787, 1.097788, 1.118062, 1.114306, 1.122418, 1.113785, 1.110784, 1.094585, 1.08247, 1.076048, 1.085618, 1.09229, 1.090472, 1.070392, 1.073962, 1.071025, 1.085273, 1.079824, 1.088871, 1.096117, 1.098615, 1.095222, 1.09859, 1.10657, 1.10679, 1.111965, 1.113286, 1.121312, 1.106516, 1.100336, 1.09735, 1.10223, 1.095066, 1.091575, 1.090954, 1.09811, 1.09789, 1.101386, 1.09986, 1.097945, 1.084539, 1.070554, 1.059419, 1.063192, 1.068851, 1.068257, 1.075027, 1.063605, 1.052158, 1.075971, 1.072987, 1.083714, 1.087256, 1.095292, 1.09998, 1.098762, 1.100723, 1.111218, 1.09924, 1.103089, 1.117472, 1.124873, 1.126095, 1.124227, 1.130235, 1.12991, 1.135894, 1.136871, 1.133723, 1.141787, 1.13911, 1.148708, 1.145792, 1.133946, 1.144564, 1.144379, 1.113764, 1.118182, 1.117439, 1.121552, 1.136955, 1.1306, 1.127302, 1.119618, 1.122423, 1.120082, 1.137516, 1.139928, 1.146724, 1.143717, 1.142184, 1.130587, 1.133433, 1.131475, 1.130986, 1.129522, 1.123274, 1.109285, 1.115355, 1.114865, 1.104108, 1.014792, 1.023965, 1.026764, 1.060253, 1.061793, 1.072461, 1.0699, 1.062842, 1.066427, 1.06673, 1.072777, 1.074191, 1.083991, 1.078677, 1.085573, 1.082677, 1.082654, 1.086232, 1.100548, 1.099546, 1.102704, 1.098334, 1.108659, 1.112099, 1.12345, 1.110846, 1.112497, 1.111842, 1.119682, 1.12098, 1.114871, 1.109461, 1.109426, 1.108041, 1.105993, 1.117711, 1.108877, 1.110777, 1.118574, 1.123332, 1.123919, 1.131901, 1.127861, 1.134662, 1.133114, 1.121061, 1.126805, 1.124843, 1.123159, 1.114248, 1.110788, 1.113613, 1.130177, 1.142471, 1.139388, 1.142326, 1.150891, 1.149644, 1.148543, 1.153609, 1.152382, 1.149549, 1.159819, 1.157715, 1.164203, 1.168522, 1.167359, 1.171363, 1.170324, 1.180298, 1.185671, 1.193596, 1.200205, 1.201755, 1.212052, 1.20742, 1.209705, 1.212731, 1.209383, 1.198161, 1.192759, 1.196347, 1.205677, 1.210021, 1.209923, 1.207525, 1.21629, 1.218732, 1.231858, 1.226087, 1.237401, 1.24779, 1.24539, 1.25162, 1.250327, 1.264424, 1.284117, 1.277527, 1.264416, 1.272942, 1.276516, 1.279455, 1.270913, 1.260428, 1.247366, 1.269634, 1.27827, 1.273778, 1.277076, 1.291851, 1.293078, 1.295093, 1.301171, 1.306508, 1.298174, 1.298065, 1.301518, 1.297211, 1.308136, 1.310344, 1.298663, 1.312745, 1.321148, 1.339939, 1.324203, 1.313748, 1.300189, 1.317334, 1.319659, 1.296531, 1.310185, 1.323841, 1.319307, 1.320799, 1.330266, 1.344742, 1.337481, 1.351999, 1.341053, 1.337908, 1.345853, 1.329012, 1.32738, 1.341201, 1.334858, 1.345922, 1.341259, 1.342547, 1.351201, 1.331467, 1.328215, 1.311233, 1.310221, 1.309438, 1.27735, 1.286661, 1.297234, 1.304414, 1.305139, 1.310751, 1.317763, 1.311195, 1.307798, 1.311656, 1.319934, 1.321434, 1.309526, 1.312958, 1.301478, 1.311732, 1.305228, 1.290181, 1.302878, 1.297666, 1.307936, 1.318486, 1.315382, 1.322515, 1.326358, 1.331439, 1.325477, 1.326516, 1.324215, 1.348213, 1.366673, 1.368586, 1.364339, 1.375848, 1.395597, 1.389634, 1.394079, 1.388749, 1.382958, 1.381693, 1.376555, 1.380166, 1.3906, 1.400989, 1.394778, 1.396628, 1.406838, 1.415064, 1.400407, 1.357313, 1.387588, 1.395082, 1.379161, 1.372514, 1.396817, 1.400401, 1.401581, 1.407319, 1.396917, 1.407682, 1.415321, 1.416261, 1.421545, 1.410975, 1.383405, 1.364549, 1.379089, 1.390013, 1.37412, 1.390141, 1.3929, 1.388309, 1.377163, 1.375405, 1.362058, 1.370715, 1.342924, 1.328387, 1.277688, 1.305779, 1.323776, 1.307188, 1.315873, 1.307951, 1.294181, 1.324522, 1.305983, 1.296678, 1.301142, 1.348803, 1.335954, 1.348651, 1.346704, 1.360459, 1.361914, 1.378243, 1.372066, 1.380127, 1.381472, 1.384886, 1.37659, 1.368228, 1.373619, 1.367733, 1.379418, 1.376956, 1.399507, 1.41186, 1.408819, 1.417993, 1.407237, 1.419208, 1.400347, 1.384951, 1.373282, 1.379813, 1.372744, 1.364178, 1.373028, 1.383678, 1.380846, 1.371264, 1.363732, 1.366578, 1.371434, 1.371157, 1.36763, 1.354922, 1.344468, 1.312901, 1.328412, 1.314807, 1.30488, 1.32278, 1.348908, 1.342907, 1.342664, 1.338023, 1.352043, 1.324162, 1.328976, 1.331461, 1.304622, 1.322015, 1.327049, 1.335935, 1.320241, 1.341508, 1.341631, 1.32388, 1.316356, 1.32391, 1.328198, 1.30183, 1.312126, 1.324193, 1.313241, 1.272658, 1.283291, 1.30361, 1.301432, 1.310255, 1.282613, 1.302232, 1.282432, 1.296197, 1.286458, 1.309679, 1.309326, 1.321606, 1.339774, 1.335551, 1.34395, 1.353743, 1.344928, 1.3476, 1.341539, 1.341141, 1.354509, 1.349797, 1.321068, 1.333233, 1.33076, 1.32026, 1.328418, 1.337584, 1.346875, 1.345535, 1.345092, 1.345104, 1.328, 1.332925, 1.338567, 1.341387, 1.343727, 1.342691, 1.330112, 1.313953, 1.309262, 1.302345, 1.308111, 1.306227, 1.319242, 1.330437, 1.333455, 1.32976, 1.310624, 1.291954, 1.29382, 1.302122, 1.291361, 1.302, 1.292211, 1.287554, 1.281075, 1.254296, 1.26207, 1.268526, 1.264877, 1.258848, 1.232974, 1.24934, 1.243335, 1.227848, 1.2414, 1.228991, 1.215499, 1.229713, 1.224927, 1.247794, 1.266072, 1.241966, 1.245296, 1.255591, 1.257419, 1.243097, 1.232978, 1.219811, 1.209829, 1.204646, 1.193985, 1.160971, 1.170594, 1.173784, 1.152559, 1.15496, 1.201028, 1.222738, 1.213, 1.21524, 1.217593, 1.194701, 1.197238, 1.209572];
 try {
   new Chart(document.getElementById('navChart'), {
     type: 'line',
